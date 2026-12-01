@@ -1,0 +1,232 @@
+﻿using BusinessLayer;
+using EntitiesLayer;
+using PresentationLayer.Class;
+using PresentationLayer.Components;
+using PresentationLayer.Forms.Users;
+using System;
+using System.Collections.Generic;
+using System.Drawing;
+using System.Windows.Forms;
+
+namespace PresentationLayer.Forms
+{
+    public partial class FormUsers : System.Windows.Forms.Form
+    {
+        public static EPermissions CurrentUser;
+        public FormUsers(EPermissions Users)
+        {
+            CurrentUser = Users;
+            InitializeComponent();
+        }
+
+        #region Load data databse
+        private void FnLoadUsers()
+        {
+            List<EUsers> ListUsers = new BUsers().ListUsersGrid();
+
+            if (ListUsers.Count > 0)
+            {
+                dataGridViewUsers.Rows.Clear();
+                foreach (EUsers item in ListUsers)
+                {
+                    dataGridViewUsers.Rows.Add(new object[] {
+                        item.Id,
+                    item.Name,
+                    item.NationalID,
+                    item.Email,
+                    item.TypeUser,
+                    item.State == true ? "Activo" : "Inactivo",
+                    item.CreationAt
+                });
+                    //dataGridViewUsers.Refresh();
+                    dataGridViewUsers.Columns["Id"].Visible = false;
+                }
+
+                if (dataGridViewUsers.Columns.Contains("btnEdit") && dataGridViewUsers.Columns.Contains("btnDelete"))
+                {
+                    dataGridViewUsers.Columns.Remove("btnEdit");
+                    dataGridViewUsers.Columns.Remove("btnDelete");
+                }
+
+                DataGridViewButtonColumn btnEditar = new DataGridViewButtonColumn();
+                btnEditar.Name = "btnEdit";
+                btnEditar.HeaderText = "Acción";
+                btnEditar.Text = "Editar";
+                btnEditar.UseColumnTextForButtonValue = true;
+                dataGridViewUsers.Columns.Add(btnEditar);
+
+                DataGridViewButtonColumn btnEliminar = new DataGridViewButtonColumn();
+                btnEliminar.Name = "btnDelete";
+                btnEliminar.HeaderText = "Acción";
+                btnEliminar.Text = "Eliminar";
+                btnEliminar.UseColumnTextForButtonValue = true;
+                dataGridViewUsers.Columns.Add(btnEliminar);
+            }
+
+        }
+        #endregion
+
+        #region Functions
+        private void FnOpenNewUser(EUsers user)
+        {
+            using (var frm = new FormNewUser(CurrentUser, user))
+            {
+                DialogResult resultado = CustomeOpenFormChild.OpenModal(frm, this);
+
+                if (resultado == DialogResult.OK)
+                {
+                    FnLoadUsers();
+                }
+            }
+        }
+        private void EliminarUsuario(int idUser)
+        {
+            string Message = "";
+
+            EUsers user = new EUsers()
+            {
+                Id = idUser,
+                ModificationAt = new DateTime(),
+                oUsersModification = new EUsers() { Id = CurrentUser.Id }
+            };
+
+            bool Result = new BUsers().Delete(user, out Message);
+
+            if (Result)
+            {
+                CustomMessageBox.Show(Message, ClassRepeat.MessageShow, MessageBoxButtons.OK, MessageBoxIcon.Information);
+                FnLoadUsers();
+            }
+            else
+            {
+                CustomMessageBox.Show(Message, ClassRepeat.MessageShow, MessageBoxButtons.OK, MessageBoxIcon.Information);
+            }
+
+        }
+
+        #endregion
+        private void btnNewUser_Click(object sender, EventArgs e)
+        {
+            EUsers user = new EUsers()
+            {
+                Id = 0,
+                Name = "",
+                NationalID = "",
+                Email = "",
+                TypeUser = "",
+                State = false
+            };
+
+            FnOpenNewUser(user);
+        }
+
+        private void FormUsers_Load(object sender, EventArgs e)
+        {
+            FnLoadUsers();
+        }
+
+        private void FormUsers_KeyDown(object sender, KeyEventArgs e)
+        {
+            if (e.Control && e.KeyCode == Keys.N)
+            {
+                e.SuppressKeyPress = true;
+                EUsers user = new EUsers()
+                {
+                    Id = 0,
+                    Name = "",
+                    NationalID = "",
+                    Email = "",
+                    TypeUser = "",
+                    State = false
+                };
+                FnOpenNewUser(user);
+            }
+        }
+
+        private void dataGridViewUsers_CellFormatting(object sender, DataGridViewCellFormattingEventArgs e)
+        {
+            if (dataGridViewUsers.Columns[e.ColumnIndex].Name == "State" && e.Value != null)
+            {
+                if (e.Value.ToString() == "Activo")
+                {
+                    e.CellStyle.ForeColor = Color.Teal;
+                }
+                else
+                {
+                    e.CellStyle.ForeColor = Color.Red;
+                }
+            }
+        }
+
+        private void dataGridViewUsers_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+            // Evitar encabezados
+            if (e.RowIndex < 0)
+                return;
+
+            if (dataGridViewUsers.Columns[e.ColumnIndex].Name == "btnDelete")
+            {
+                int id = Convert.ToInt32(dataGridViewUsers.Rows[e.RowIndex].Cells["Id"].Value);
+                string nombre = dataGridViewUsers.Rows[e.RowIndex].Cells["NameUsers"].Value.ToString();
+
+                if (CustomMessageBox.Show($"¿Seguro deseas eliminar el usuario: {nombre}?", ClassRepeat.MessageShow, MessageBoxButtons.YesNo, MessageBoxIcon.Question, this) == DialogResult.Yes)
+                {
+                    EliminarUsuario(id);
+                }
+            }
+            if (dataGridViewUsers.Columns[e.ColumnIndex].Name == "btnEdit")
+            {
+                int id = Convert.ToInt32(dataGridViewUsers.Rows[e.RowIndex].Cells["Id"].Value);
+                string name = dataGridViewUsers.Rows[e.RowIndex].Cells["NameUsers"].Value.ToString();
+                string nationalId = dataGridViewUsers.Rows[e.RowIndex].Cells["NationalID"].Value.ToString();
+                string email = dataGridViewUsers.Rows[e.RowIndex].Cells["Email"].Value.ToString();
+                string typeUser = dataGridViewUsers.Rows[e.RowIndex].Cells["TypeUser"].Value.ToString();
+                string state = dataGridViewUsers.Rows[e.RowIndex].Cells["State"].Value.ToString();
+                bool valueState = state == "Activo" ? true : false;
+
+                EUsers user = new EUsers()
+                {
+                    Id = id,
+                    Name = name,
+                    NationalID = nationalId,
+                    Email = email,
+                    TypeUser = typeUser,
+                    State = valueState
+                };
+
+                FnOpenNewUser(user);
+            }
+        }
+
+        private void dataGridViewUsers_CellDoubleClick(object sender, DataGridViewCellEventArgs e)
+        {
+            if (dataGridViewUsers.Rows.Count > 0)
+            {
+                int id = Convert.ToInt32(dataGridViewUsers.Rows[e.RowIndex].Cells["Id"].Value);
+                string name = dataGridViewUsers.Rows[e.RowIndex].Cells["NameUsers"].Value.ToString();
+                string nationalId = dataGridViewUsers.Rows[e.RowIndex].Cells["NationalID"].Value.ToString();
+                string email = dataGridViewUsers.Rows[e.RowIndex].Cells["Email"].Value.ToString();
+                string typeUser = dataGridViewUsers.Rows[e.RowIndex].Cells["TypeUser"].Value.ToString();
+                string state = dataGridViewUsers.Rows[e.RowIndex].Cells["State"].Value.ToString();
+                bool valueState = state == "Activo" ? true : false;
+
+                EUsers user = new EUsers()
+                {
+                    Id = id,
+                    Name = name,
+                    NationalID = nationalId,
+                    Email = email,
+                    TypeUser = typeUser,
+                    State = valueState
+                };
+
+                FnOpenNewUser(user);
+            }
+            else
+            {
+                CustomMessageBox.Show("Aún no hay registros en la base de datos", ClassRepeat.MessageShow, MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+
+        }
+    }
+}
