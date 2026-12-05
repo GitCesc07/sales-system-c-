@@ -8,7 +8,7 @@ namespace EntitiesLayer
 {
     public class ESuppliers
     {
-        public string Id { get; set; }
+        public int Id { get; set; }
         public string Name { get; set; }
         public string Address { get; set; }
         public string City { get; set; }
@@ -20,7 +20,7 @@ namespace EntitiesLayer
         public bool State { get; set; }
         public DateTime CreationAt { get; set; }
         public DateTime ModificationAt { get; set; }
-        public EUsers oUserCreator { get; set; }
-        public EUsers oUserModification { get; set; }        
+        public EUsers oUsersCreator { get; set; }
+        public EUsers oUsersModification { get; set; }        
     }
 }

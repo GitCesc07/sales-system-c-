@@ -41,7 +41,11 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="BBrands.cs" />
+    <Compile Include="BCategories.cs" />
     <Compile Include="BPermissions.cs" />
+    <Compile Include="BStore.cs" />
+    <Compile Include="BUnitOfmeasurements.cs" />
     <Compile Include="BUsers.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>

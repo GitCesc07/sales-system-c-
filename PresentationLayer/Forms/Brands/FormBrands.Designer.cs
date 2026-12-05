@@ -64,7 +64,7 @@ namespace PresentationLayer.Forms.Brands
             this.dataGridViewUsers.AllowUserToAddRows = false;
             this.dataGridViewUsers.AllowUserToDeleteRows = false;
             this.dataGridViewUsers.AllowUserToOrderColumns = true;
-            this.dataGridViewUsers.BackgroundColor = System.Drawing.Color.Gainsboro;
+            this.dataGridViewUsers.BackgroundColor = System.Drawing.Color.Azure;
             this.dataGridViewUsers.CellBorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.None;
             this.dataGridViewUsers.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dataGridViewUsers.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {

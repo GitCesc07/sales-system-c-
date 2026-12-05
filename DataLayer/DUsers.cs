@@ -265,7 +265,6 @@ namespace DataLayer
 
             return IdUserGenerate;
         }
-
         public bool Edit(EUsers user, out string Message)
         {
             bool Result = false;
@@ -302,7 +301,6 @@ namespace DataLayer
 
             return Result;
         }
-
         public bool Delete(EUsers user, out string Message)
         {
             bool Result = false;

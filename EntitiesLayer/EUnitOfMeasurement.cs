@@ -13,7 +13,7 @@ namespace EntitiesLayer
         public string Abbreviation { get; set; }
         public DateTime CreationAt { get; set; }
         public DateTime ModificationAt { get; set; }
-        public EUsers oUserCreator { get; set; }
-        public EUsers oUserModification { get; set; }
+        public EUsers oUsersCreator { get; set; }
+        public EUsers oUsersModification { get; set; }
     }
 }

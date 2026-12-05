@@ -32,12 +32,23 @@ namespace PresentationLayer.Form
             this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormMain));
             this.panelHeader = new System.Windows.Forms.Panel();
+            this.pictureBoxMenu = new System.Windows.Forms.PictureBox();
+            this.pictureBoxLogout = new System.Windows.Forms.PictureBox();
             this.labelTime = new System.Windows.Forms.Label();
             this.labelPath = new System.Windows.Forms.Label();
             this.panelSideBar = new System.Windows.Forms.Panel();
             this.panelMenu = new System.Windows.Forms.FlowLayoutPanel();
+            this.btnCashRegisterMenu = new System.Windows.Forms.Button();
+            this.btnInventoryMenu = new System.Windows.Forms.Button();
+            this.btnBuysMenu = new System.Windows.Forms.Button();
+            this.btnSalesMenu = new System.Windows.Forms.Button();
+            this.btnBalanceSuppliersMenu = new System.Windows.Forms.Button();
+            this.btnBalanceCustomersMenu = new System.Windows.Forms.Button();
+            this.btnConfigurationMenu = new System.Windows.Forms.Button();
             this.panelSidebarFooter = new System.Windows.Forms.Panel();
+            this.pictureBoxUsers = new System.Windows.Forms.PictureBox();
             this.labelNameUser = new System.Windows.Forms.Label();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.panelForms = new System.Windows.Forms.Panel();
             this.timerDatetime = new System.Windows.Forms.Timer(this.components);
             this.flowLayoutPanelSubHeader = new System.Windows.Forms.FlowLayoutPanel();
@@ -54,26 +65,17 @@ namespace PresentationLayer.Form
             this.btnSuppliers = new System.Windows.Forms.Button();
             this.btnCustomers = new System.Windows.Forms.Button();
             this.btnCompany = new System.Windows.Forms.Button();
-            this.pictureBoxMenu = new System.Windows.Forms.PictureBox();
-            this.pictureBoxLogout = new System.Windows.Forms.PictureBox();
-            this.btnCashRegisterMenu = new System.Windows.Forms.Button();
-            this.btnInventoryMenu = new System.Windows.Forms.Button();
-            this.btnBuysMenu = new System.Windows.Forms.Button();
-            this.btnSalesMenu = new System.Windows.Forms.Button();
-            this.btnBalanceSuppliersMenu = new System.Windows.Forms.Button();
-            this.btnBalanceCustomersMenu = new System.Windows.Forms.Button();
-            this.btnConfigurationMenu = new System.Windows.Forms.Button();
-            this.pictureBoxUsers = new System.Windows.Forms.PictureBox();
-            this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.btnMethodPayments = new System.Windows.Forms.Button();
+            this.btnDollarExchangeRate = new System.Windows.Forms.Button();
             this.panelHeader.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxMenu)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxLogout)).BeginInit();
             this.panelSideBar.SuspendLayout();
             this.panelMenu.SuspendLayout();
             this.panelSidebarFooter.SuspendLayout();
-            this.flowLayoutPanelSubHeader.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxMenu)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxLogout)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBoxUsers)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
+            this.flowLayoutPanelSubHeader.SuspendLayout();
             this.SuspendLayout();
             // 
             // panelHeader
@@ -89,6 +91,33 @@ namespace PresentationLayer.Form
             this.panelHeader.Name = "panelHeader";
             this.panelHeader.Size = new System.Drawing.Size(1082, 33);
             this.panelHeader.TabIndex = 1;
+            // 
+            // pictureBoxMenu
+            // 
+            this.pictureBoxMenu.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left)));
+            this.pictureBoxMenu.Image = global::PresentationLayer.Properties.Resources.icon_x;
+            this.pictureBoxMenu.Location = new System.Drawing.Point(7, 4);
+            this.pictureBoxMenu.Name = "pictureBoxMenu";
+            this.pictureBoxMenu.Size = new System.Drawing.Size(24, 24);
+            this.pictureBoxMenu.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBoxMenu.TabIndex = 0;
+            this.pictureBoxMenu.TabStop = false;
+            this.pictureBoxMenu.Click += new System.EventHandler(this.pictureBoxMenu_Click);
+            // 
+            // pictureBoxLogout
+            // 
+            this.pictureBoxLogout.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.pictureBoxLogout.Image = global::PresentationLayer.Properties.Resources.logout;
+            this.pictureBoxLogout.Location = new System.Drawing.Point(1048, 5);
+            this.pictureBoxLogout.Margin = new System.Windows.Forms.Padding(4);
+            this.pictureBoxLogout.Name = "pictureBoxLogout";
+            this.pictureBoxLogout.Size = new System.Drawing.Size(24, 23);
+            this.pictureBoxLogout.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBoxLogout.TabIndex = 4;
+            this.pictureBoxLogout.TabStop = false;
+            this.pictureBoxLogout.Click += new System.EventHandler(this.pictureBoxLogout_Click);
             // 
             // labelTime
             // 
@@ -143,6 +172,107 @@ namespace PresentationLayer.Form
             this.panelMenu.Size = new System.Drawing.Size(202, 700);
             this.panelMenu.TabIndex = 3;
             // 
+            // btnCashRegisterMenu
+            // 
+            this.btnCashRegisterMenu.BackColor = System.Drawing.Color.White;
+            this.btnCashRegisterMenu.FlatAppearance.BorderSize = 0;
+            this.btnCashRegisterMenu.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnCashRegisterMenu.Image = global::PresentationLayer.Properties.Resources.icon_caja;
+            this.btnCashRegisterMenu.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnCashRegisterMenu.Location = new System.Drawing.Point(3, 3);
+            this.btnCashRegisterMenu.Name = "btnCashRegisterMenu";
+            this.btnCashRegisterMenu.Size = new System.Drawing.Size(180, 40);
+            this.btnCashRegisterMenu.TabIndex = 20;
+            this.btnCashRegisterMenu.Text = "Caja (POS)";
+            this.btnCashRegisterMenu.UseVisualStyleBackColor = false;
+            // 
+            // btnInventoryMenu
+            // 
+            this.btnInventoryMenu.BackColor = System.Drawing.Color.White;
+            this.btnInventoryMenu.FlatAppearance.BorderSize = 0;
+            this.btnInventoryMenu.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnInventoryMenu.Image = global::PresentationLayer.Properties.Resources.icon_inventory;
+            this.btnInventoryMenu.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnInventoryMenu.Location = new System.Drawing.Point(3, 49);
+            this.btnInventoryMenu.Name = "btnInventoryMenu";
+            this.btnInventoryMenu.Size = new System.Drawing.Size(180, 40);
+            this.btnInventoryMenu.TabIndex = 12;
+            this.btnInventoryMenu.Text = "Inventario";
+            this.btnInventoryMenu.UseVisualStyleBackColor = false;
+            this.btnInventoryMenu.Click += new System.EventHandler(this.btnInventoryMenu_Click);
+            // 
+            // btnBuysMenu
+            // 
+            this.btnBuysMenu.BackColor = System.Drawing.Color.White;
+            this.btnBuysMenu.FlatAppearance.BorderSize = 0;
+            this.btnBuysMenu.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnBuysMenu.Image = global::PresentationLayer.Properties.Resources.icon_buys;
+            this.btnBuysMenu.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnBuysMenu.Location = new System.Drawing.Point(3, 95);
+            this.btnBuysMenu.Name = "btnBuysMenu";
+            this.btnBuysMenu.Size = new System.Drawing.Size(180, 40);
+            this.btnBuysMenu.TabIndex = 14;
+            this.btnBuysMenu.Text = "Compras";
+            this.btnBuysMenu.UseVisualStyleBackColor = false;
+            this.btnBuysMenu.Click += new System.EventHandler(this.btnBuysMenu_Click);
+            // 
+            // btnSalesMenu
+            // 
+            this.btnSalesMenu.BackColor = System.Drawing.Color.White;
+            this.btnSalesMenu.FlatAppearance.BorderSize = 0;
+            this.btnSalesMenu.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnSalesMenu.Image = global::PresentationLayer.Properties.Resources.icon_sales;
+            this.btnSalesMenu.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnSalesMenu.Location = new System.Drawing.Point(3, 141);
+            this.btnSalesMenu.Name = "btnSalesMenu";
+            this.btnSalesMenu.Size = new System.Drawing.Size(180, 40);
+            this.btnSalesMenu.TabIndex = 16;
+            this.btnSalesMenu.Text = "Ventas";
+            this.btnSalesMenu.UseVisualStyleBackColor = false;
+            // 
+            // btnBalanceSuppliersMenu
+            // 
+            this.btnBalanceSuppliersMenu.BackColor = System.Drawing.Color.White;
+            this.btnBalanceSuppliersMenu.FlatAppearance.BorderSize = 0;
+            this.btnBalanceSuppliersMenu.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnBalanceSuppliersMenu.Image = global::PresentationLayer.Properties.Resources.cuentas_por_pagar;
+            this.btnBalanceSuppliersMenu.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnBalanceSuppliersMenu.Location = new System.Drawing.Point(3, 187);
+            this.btnBalanceSuppliersMenu.Name = "btnBalanceSuppliersMenu";
+            this.btnBalanceSuppliersMenu.Size = new System.Drawing.Size(180, 40);
+            this.btnBalanceSuppliersMenu.TabIndex = 18;
+            this.btnBalanceSuppliersMenu.Text = "C. por pagar";
+            this.btnBalanceSuppliersMenu.UseVisualStyleBackColor = false;
+            // 
+            // btnBalanceCustomersMenu
+            // 
+            this.btnBalanceCustomersMenu.BackColor = System.Drawing.Color.White;
+            this.btnBalanceCustomersMenu.FlatAppearance.BorderSize = 0;
+            this.btnBalanceCustomersMenu.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnBalanceCustomersMenu.Image = global::PresentationLayer.Properties.Resources.cuenta_por_cobrar;
+            this.btnBalanceCustomersMenu.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnBalanceCustomersMenu.Location = new System.Drawing.Point(3, 233);
+            this.btnBalanceCustomersMenu.Name = "btnBalanceCustomersMenu";
+            this.btnBalanceCustomersMenu.Size = new System.Drawing.Size(180, 40);
+            this.btnBalanceCustomersMenu.TabIndex = 19;
+            this.btnBalanceCustomersMenu.Text = "C. por cobrar";
+            this.btnBalanceCustomersMenu.UseVisualStyleBackColor = false;
+            // 
+            // btnConfigurationMenu
+            // 
+            this.btnConfigurationMenu.BackColor = System.Drawing.Color.White;
+            this.btnConfigurationMenu.FlatAppearance.BorderSize = 0;
+            this.btnConfigurationMenu.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnConfigurationMenu.Image = global::PresentationLayer.Properties.Resources.icon_configuracion;
+            this.btnConfigurationMenu.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnConfigurationMenu.Location = new System.Drawing.Point(3, 279);
+            this.btnConfigurationMenu.Name = "btnConfigurationMenu";
+            this.btnConfigurationMenu.Size = new System.Drawing.Size(180, 40);
+            this.btnConfigurationMenu.TabIndex = 21;
+            this.btnConfigurationMenu.Text = "Configuración";
+            this.btnConfigurationMenu.UseVisualStyleBackColor = false;
+            this.btnConfigurationMenu.Click += new System.EventHandler(this.btnConfigurationMenu_Click);
+            // 
             // panelSidebarFooter
             // 
             this.panelSidebarFooter.BackColor = System.Drawing.Color.SeaShell;
@@ -154,6 +284,16 @@ namespace PresentationLayer.Form
             this.panelSidebarFooter.Name = "panelSidebarFooter";
             this.panelSidebarFooter.Size = new System.Drawing.Size(202, 38);
             this.panelSidebarFooter.TabIndex = 2;
+            // 
+            // pictureBoxUsers
+            // 
+            this.pictureBoxUsers.Image = ((System.Drawing.Image)(resources.GetObject("pictureBoxUsers.Image")));
+            this.pictureBoxUsers.Location = new System.Drawing.Point(171, 4);
+            this.pictureBoxUsers.Name = "pictureBoxUsers";
+            this.pictureBoxUsers.Size = new System.Drawing.Size(30, 30);
+            this.pictureBoxUsers.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBoxUsers.TabIndex = 4;
+            this.pictureBoxUsers.TabStop = false;
             // 
             // labelNameUser
             // 
@@ -167,6 +307,18 @@ namespace PresentationLayer.Form
             this.labelNameUser.TabIndex = 21;
             this.labelNameUser.Text = "César Augusto Urroz Renteria";
             this.labelNameUser.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            // 
+            // pictureBox1
+            // 
+            this.pictureBox1.Dock = System.Windows.Forms.DockStyle.Top;
+            this.pictureBox1.Image = global::PresentationLayer.Properties.Resources.logotipo;
+            this.pictureBox1.Location = new System.Drawing.Point(0, 0);
+            this.pictureBox1.Margin = new System.Windows.Forms.Padding(4);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(202, 76);
+            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox1.TabIndex = 0;
+            this.pictureBox1.TabStop = false;
             // 
             // panelForms
             // 
@@ -200,6 +352,8 @@ namespace PresentationLayer.Form
             this.flowLayoutPanelSubHeader.Controls.Add(this.btnSuppliers);
             this.flowLayoutPanelSubHeader.Controls.Add(this.btnCustomers);
             this.flowLayoutPanelSubHeader.Controls.Add(this.btnCompany);
+            this.flowLayoutPanelSubHeader.Controls.Add(this.btnMethodPayments);
+            this.flowLayoutPanelSubHeader.Controls.Add(this.btnDollarExchangeRate);
             this.flowLayoutPanelSubHeader.Dock = System.Windows.Forms.DockStyle.Top;
             this.flowLayoutPanelSubHeader.Location = new System.Drawing.Point(202, 33);
             this.flowLayoutPanelSubHeader.Name = "flowLayoutPanelSubHeader";
@@ -298,7 +452,7 @@ namespace PresentationLayer.Form
             this.btnProducts.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnProducts.Location = new System.Drawing.Point(654, 3);
             this.btnProducts.Name = "btnProducts";
-            this.btnProducts.Size = new System.Drawing.Size(112, 40);
+            this.btnProducts.Size = new System.Drawing.Size(123, 40);
             this.btnProducts.TabIndex = 20;
             this.btnProducts.Text = "Productos";
             this.btnProducts.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
@@ -312,9 +466,9 @@ namespace PresentationLayer.Form
             this.btnInventory.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnInventory.Image = global::PresentationLayer.Properties.Resources.icon_inventory;
             this.btnInventory.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnInventory.Location = new System.Drawing.Point(772, 3);
+            this.btnInventory.Location = new System.Drawing.Point(783, 3);
             this.btnInventory.Name = "btnInventory";
-            this.btnInventory.Size = new System.Drawing.Size(112, 40);
+            this.btnInventory.Size = new System.Drawing.Size(122, 40);
             this.btnInventory.TabIndex = 21;
             this.btnInventory.Text = "Inventario";
             this.btnInventory.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
@@ -328,7 +482,7 @@ namespace PresentationLayer.Form
             this.btnAjustmentInventory.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnAjustmentInventory.Image = global::PresentationLayer.Properties.Resources.icon_ajustInventory;
             this.btnAjustmentInventory.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnAjustmentInventory.Location = new System.Drawing.Point(890, 3);
+            this.btnAjustmentInventory.Location = new System.Drawing.Point(911, 3);
             this.btnAjustmentInventory.Name = "btnAjustmentInventory";
             this.btnAjustmentInventory.Size = new System.Drawing.Size(185, 40);
             this.btnAjustmentInventory.TabIndex = 25;
@@ -344,7 +498,7 @@ namespace PresentationLayer.Form
             this.btnKardex.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnKardex.Image = global::PresentationLayer.Properties.Resources.icon_kardex;
             this.btnKardex.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnKardex.Location = new System.Drawing.Point(1081, 3);
+            this.btnKardex.Location = new System.Drawing.Point(1102, 3);
             this.btnKardex.Name = "btnKardex";
             this.btnKardex.Size = new System.Drawing.Size(101, 40);
             this.btnKardex.TabIndex = 22;
@@ -360,7 +514,7 @@ namespace PresentationLayer.Form
             this.btnSalesQuote.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnSalesQuote.Image = global::PresentationLayer.Properties.Resources.icon_salesquote;
             this.btnSalesQuote.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnSalesQuote.Location = new System.Drawing.Point(1188, 3);
+            this.btnSalesQuote.Location = new System.Drawing.Point(1209, 3);
             this.btnSalesQuote.Name = "btnSalesQuote";
             this.btnSalesQuote.Size = new System.Drawing.Size(114, 40);
             this.btnSalesQuote.TabIndex = 15;
@@ -376,7 +530,7 @@ namespace PresentationLayer.Form
             this.btnSuppliers.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnSuppliers.Image = global::PresentationLayer.Properties.Resources.suppliers;
             this.btnSuppliers.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnSuppliers.Location = new System.Drawing.Point(1308, 3);
+            this.btnSuppliers.Location = new System.Drawing.Point(1329, 3);
             this.btnSuppliers.Name = "btnSuppliers";
             this.btnSuppliers.Size = new System.Drawing.Size(133, 40);
             this.btnSuppliers.TabIndex = 24;
@@ -392,7 +546,7 @@ namespace PresentationLayer.Form
             this.btnCustomers.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnCustomers.Image = global::PresentationLayer.Properties.Resources.customers;
             this.btnCustomers.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnCustomers.Location = new System.Drawing.Point(1447, 3);
+            this.btnCustomers.Location = new System.Drawing.Point(1468, 3);
             this.btnCustomers.Name = "btnCustomers";
             this.btnCustomers.Size = new System.Drawing.Size(101, 40);
             this.btnCustomers.TabIndex = 23;
@@ -408,7 +562,7 @@ namespace PresentationLayer.Form
             this.btnCompany.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnCompany.Image = global::PresentationLayer.Properties.Resources.home;
             this.btnCompany.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnCompany.Location = new System.Drawing.Point(1554, 3);
+            this.btnCompany.Location = new System.Drawing.Point(1575, 3);
             this.btnCompany.Name = "btnCompany";
             this.btnCompany.Size = new System.Drawing.Size(112, 40);
             this.btnCompany.TabIndex = 26;
@@ -417,154 +571,37 @@ namespace PresentationLayer.Form
             this.btnCompany.UseVisualStyleBackColor = false;
             this.btnCompany.Visible = false;
             // 
-            // pictureBoxMenu
+            // btnMethodPayments
             // 
-            this.pictureBoxMenu.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left)));
-            this.pictureBoxMenu.Image = global::PresentationLayer.Properties.Resources.icon_x;
-            this.pictureBoxMenu.Location = new System.Drawing.Point(7, 4);
-            this.pictureBoxMenu.Name = "pictureBoxMenu";
-            this.pictureBoxMenu.Size = new System.Drawing.Size(24, 24);
-            this.pictureBoxMenu.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBoxMenu.TabIndex = 0;
-            this.pictureBoxMenu.TabStop = false;
-            this.pictureBoxMenu.Click += new System.EventHandler(this.pictureBoxMenu_Click);
+            this.btnMethodPayments.BackColor = System.Drawing.Color.White;
+            this.btnMethodPayments.FlatAppearance.BorderSize = 0;
+            this.btnMethodPayments.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnMethodPayments.Image = global::PresentationLayer.Properties.Resources.payment_method;
+            this.btnMethodPayments.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnMethodPayments.Location = new System.Drawing.Point(1693, 3);
+            this.btnMethodPayments.Name = "btnMethodPayments";
+            this.btnMethodPayments.Size = new System.Drawing.Size(165, 40);
+            this.btnMethodPayments.TabIndex = 27;
+            this.btnMethodPayments.Text = "Metodo de pago";
+            this.btnMethodPayments.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.btnMethodPayments.UseVisualStyleBackColor = false;
+            this.btnMethodPayments.Visible = false;
             // 
-            // pictureBoxLogout
+            // btnDollarExchangeRate
             // 
-            this.pictureBoxLogout.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.pictureBoxLogout.Image = global::PresentationLayer.Properties.Resources.logout;
-            this.pictureBoxLogout.Location = new System.Drawing.Point(1048, 5);
-            this.pictureBoxLogout.Margin = new System.Windows.Forms.Padding(4);
-            this.pictureBoxLogout.Name = "pictureBoxLogout";
-            this.pictureBoxLogout.Size = new System.Drawing.Size(24, 23);
-            this.pictureBoxLogout.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBoxLogout.TabIndex = 4;
-            this.pictureBoxLogout.TabStop = false;
-            this.pictureBoxLogout.Click += new System.EventHandler(this.pictureBoxLogout_Click);
-            // 
-            // btnCashRegisterMenu
-            // 
-            this.btnCashRegisterMenu.BackColor = System.Drawing.Color.White;
-            this.btnCashRegisterMenu.FlatAppearance.BorderSize = 0;
-            this.btnCashRegisterMenu.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnCashRegisterMenu.Image = global::PresentationLayer.Properties.Resources.icon_caja;
-            this.btnCashRegisterMenu.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnCashRegisterMenu.Location = new System.Drawing.Point(3, 3);
-            this.btnCashRegisterMenu.Name = "btnCashRegisterMenu";
-            this.btnCashRegisterMenu.Size = new System.Drawing.Size(180, 40);
-            this.btnCashRegisterMenu.TabIndex = 20;
-            this.btnCashRegisterMenu.Text = "Caja (POS)";
-            this.btnCashRegisterMenu.UseVisualStyleBackColor = false;
-            // 
-            // btnInventoryMenu
-            // 
-            this.btnInventoryMenu.BackColor = System.Drawing.Color.White;
-            this.btnInventoryMenu.FlatAppearance.BorderSize = 0;
-            this.btnInventoryMenu.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnInventoryMenu.Image = global::PresentationLayer.Properties.Resources.icon_inventory;
-            this.btnInventoryMenu.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnInventoryMenu.Location = new System.Drawing.Point(3, 49);
-            this.btnInventoryMenu.Name = "btnInventoryMenu";
-            this.btnInventoryMenu.Size = new System.Drawing.Size(180, 40);
-            this.btnInventoryMenu.TabIndex = 12;
-            this.btnInventoryMenu.Text = "Inventario";
-            this.btnInventoryMenu.UseVisualStyleBackColor = false;
-            this.btnInventoryMenu.Click += new System.EventHandler(this.btnInventoryMenu_Click);
-            // 
-            // btnBuysMenu
-            // 
-            this.btnBuysMenu.BackColor = System.Drawing.Color.White;
-            this.btnBuysMenu.FlatAppearance.BorderSize = 0;
-            this.btnBuysMenu.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnBuysMenu.Image = global::PresentationLayer.Properties.Resources.icon_buys;
-            this.btnBuysMenu.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnBuysMenu.Location = new System.Drawing.Point(3, 95);
-            this.btnBuysMenu.Name = "btnBuysMenu";
-            this.btnBuysMenu.Size = new System.Drawing.Size(180, 40);
-            this.btnBuysMenu.TabIndex = 14;
-            this.btnBuysMenu.Text = "Compras";
-            this.btnBuysMenu.UseVisualStyleBackColor = false;
-            // 
-            // btnSalesMenu
-            // 
-            this.btnSalesMenu.BackColor = System.Drawing.Color.White;
-            this.btnSalesMenu.FlatAppearance.BorderSize = 0;
-            this.btnSalesMenu.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnSalesMenu.Image = global::PresentationLayer.Properties.Resources.icon_sales;
-            this.btnSalesMenu.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnSalesMenu.Location = new System.Drawing.Point(3, 141);
-            this.btnSalesMenu.Name = "btnSalesMenu";
-            this.btnSalesMenu.Size = new System.Drawing.Size(180, 40);
-            this.btnSalesMenu.TabIndex = 16;
-            this.btnSalesMenu.Text = "Ventas";
-            this.btnSalesMenu.UseVisualStyleBackColor = false;
-            // 
-            // btnBalanceSuppliersMenu
-            // 
-            this.btnBalanceSuppliersMenu.BackColor = System.Drawing.Color.White;
-            this.btnBalanceSuppliersMenu.FlatAppearance.BorderSize = 0;
-            this.btnBalanceSuppliersMenu.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnBalanceSuppliersMenu.Image = global::PresentationLayer.Properties.Resources.cuentas_por_pagar;
-            this.btnBalanceSuppliersMenu.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnBalanceSuppliersMenu.Location = new System.Drawing.Point(3, 187);
-            this.btnBalanceSuppliersMenu.Name = "btnBalanceSuppliersMenu";
-            this.btnBalanceSuppliersMenu.Size = new System.Drawing.Size(180, 40);
-            this.btnBalanceSuppliersMenu.TabIndex = 18;
-            this.btnBalanceSuppliersMenu.Text = "C. por pagar";
-            this.btnBalanceSuppliersMenu.UseVisualStyleBackColor = false;
-            // 
-            // btnBalanceCustomersMenu
-            // 
-            this.btnBalanceCustomersMenu.BackColor = System.Drawing.Color.White;
-            this.btnBalanceCustomersMenu.FlatAppearance.BorderSize = 0;
-            this.btnBalanceCustomersMenu.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnBalanceCustomersMenu.Image = global::PresentationLayer.Properties.Resources.cuenta_por_cobrar;
-            this.btnBalanceCustomersMenu.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnBalanceCustomersMenu.Location = new System.Drawing.Point(3, 233);
-            this.btnBalanceCustomersMenu.Name = "btnBalanceCustomersMenu";
-            this.btnBalanceCustomersMenu.Size = new System.Drawing.Size(180, 40);
-            this.btnBalanceCustomersMenu.TabIndex = 19;
-            this.btnBalanceCustomersMenu.Text = "C. por cobrar";
-            this.btnBalanceCustomersMenu.UseVisualStyleBackColor = false;
-            // 
-            // btnConfigurationMenu
-            // 
-            this.btnConfigurationMenu.BackColor = System.Drawing.Color.White;
-            this.btnConfigurationMenu.FlatAppearance.BorderSize = 0;
-            this.btnConfigurationMenu.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnConfigurationMenu.Image = global::PresentationLayer.Properties.Resources.icon_configuracion;
-            this.btnConfigurationMenu.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnConfigurationMenu.Location = new System.Drawing.Point(3, 279);
-            this.btnConfigurationMenu.Name = "btnConfigurationMenu";
-            this.btnConfigurationMenu.Size = new System.Drawing.Size(180, 40);
-            this.btnConfigurationMenu.TabIndex = 21;
-            this.btnConfigurationMenu.Text = "Configuración";
-            this.btnConfigurationMenu.UseVisualStyleBackColor = false;
-            this.btnConfigurationMenu.Click += new System.EventHandler(this.btnConfigurationMenu_Click);
-            // 
-            // pictureBoxUsers
-            // 
-            this.pictureBoxUsers.Image = ((System.Drawing.Image)(resources.GetObject("pictureBoxUsers.Image")));
-            this.pictureBoxUsers.Location = new System.Drawing.Point(171, 4);
-            this.pictureBoxUsers.Name = "pictureBoxUsers";
-            this.pictureBoxUsers.Size = new System.Drawing.Size(30, 30);
-            this.pictureBoxUsers.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBoxUsers.TabIndex = 4;
-            this.pictureBoxUsers.TabStop = false;
-            // 
-            // pictureBox1
-            // 
-            this.pictureBox1.Dock = System.Windows.Forms.DockStyle.Top;
-            this.pictureBox1.Image = global::PresentationLayer.Properties.Resources.logotipo;
-            this.pictureBox1.Location = new System.Drawing.Point(0, 0);
-            this.pictureBox1.Margin = new System.Windows.Forms.Padding(4);
-            this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(202, 76);
-            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox1.TabIndex = 0;
-            this.pictureBox1.TabStop = false;
+            this.btnDollarExchangeRate.BackColor = System.Drawing.Color.White;
+            this.btnDollarExchangeRate.FlatAppearance.BorderSize = 0;
+            this.btnDollarExchangeRate.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnDollarExchangeRate.Image = global::PresentationLayer.Properties.Resources.currency_change;
+            this.btnDollarExchangeRate.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnDollarExchangeRate.Location = new System.Drawing.Point(1864, 3);
+            this.btnDollarExchangeRate.Name = "btnDollarExchangeRate";
+            this.btnDollarExchangeRate.Size = new System.Drawing.Size(165, 40);
+            this.btnDollarExchangeRate.TabIndex = 28;
+            this.btnDollarExchangeRate.Text = "Cambio de dolar";
+            this.btnDollarExchangeRate.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.btnDollarExchangeRate.UseVisualStyleBackColor = false;
+            this.btnDollarExchangeRate.Visible = false;
             // 
             // FormMain
             // 
@@ -582,20 +619,19 @@ namespace PresentationLayer.Form
             this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "FormMain";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
-            this.Text = "Principal";
             this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.FormMain_FormClosing);
             this.Load += new System.EventHandler(this.FormMain_Load);
             this.panelHeader.ResumeLayout(false);
             this.panelHeader.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxMenu)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxLogout)).EndInit();
             this.panelSideBar.ResumeLayout(false);
             this.panelMenu.ResumeLayout(false);
             this.panelSidebarFooter.ResumeLayout(false);
-            this.flowLayoutPanelSubHeader.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxMenu)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxLogout)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBoxUsers)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
+            this.flowLayoutPanelSubHeader.ResumeLayout(false);
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -637,5 +673,7 @@ namespace PresentationLayer.Form
         private System.Windows.Forms.Button btnAjustmentInventory;
         private System.Windows.Forms.Button btnCompany;
         private System.Windows.Forms.FlowLayoutPanel flowLayoutPanelSubHeader;
+        private System.Windows.Forms.Button btnMethodPayments;
+        private System.Windows.Forms.Button btnDollarExchangeRate;
     }
 }

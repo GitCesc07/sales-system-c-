@@ -78,15 +78,57 @@ namespace PresentationLayer.Form
             }
         }
 
-        private void FnChangeColorButton(Button previousButton, Button button)
+
+        private void FnEnableModulsConfiguration()
         {
-            if (previousButton.Text != "")
+            btnUsers.Enabled = CurrentUser.UsersView;
+            btnCompany.Enabled = CurrentUser.CompanyView;
+            btnDollarExchangeRate.Enabled = CurrentUser.DollarExchangeRateView;
+            btnMethodPayments.Enabled = CurrentUser.MethodPaymentView;
+        }
+        private void FnEnableModulsInventory()
+        {
+            btnBrands.Enabled = CurrentUser.BrandsView;
+            btnCategories.Enabled = CurrentUser.CategoriesView;
+            btnUnitOfMeasurements.Enabled = CurrentUser.UnitOfMeasurementView;
+            btnStore.Enabled = CurrentUser.StoreView;
+            btnProducts.Enabled = CurrentUser.ProductsView;
+            btnInventory.Enabled = CurrentUser.InventoryView;
+            btnAjustmentInventory.Enabled = CurrentUser.InventoryView;
+            btnKardex.Enabled = CurrentUser.KardexView;
+        }
+        private void FnValidatePermissions()
+        {
+            // Moduls configuration
+            if(CurrentUser.CompanyView == true || CurrentUser.UsersView == true || 
+                CurrentUser.DollarExchangeRateView == true || CurrentUser.MethodPaymentView == true)
             {
-                previousButton.BackColor = Color.White;
+                btnConfigurationMenu.Enabled = true;
+                FnEnableModulsConfiguration();
+            }
+            else
+            {
+                btnConfigurationMenu.Enabled = false;
+                FnEnableModulsConfiguration();
             }
 
-            button.BackColor = Color.FromArgb(142, 202, 230);Color.FromArgb(142, 202, 230);
+            // Moduls Inventory
+            if(CurrentUser.BrandsView == true || CurrentUser.CategoriesView || CurrentUser.UnitOfMeasurementView == true ||
+                CurrentUser.StoreView == true || CurrentUser.ProductsView == true || CurrentUser.InventoryView == true ||
+                CurrentUser.KardexView == true)
+            {
+                btnInventoryMenu.Enabled = true;
+                FnEnableModulsInventory();
+            }
+            else
+            {
+                btnInventoryMenu.Enabled = false;
+                FnEnableModulsInventory();
+            }
+
+            // Moduls 
         }
+       
         #endregion
 
 
@@ -125,6 +167,7 @@ namespace PresentationLayer.Form
 
         private void FormMain_Load(object sender, EventArgs e)
         {
+            FnValidatePermissions();
             labelNameUser.Text = CurrentUser.oUser.Name;
 
             var MensajeAyuda = new ToolTip();
@@ -147,6 +190,8 @@ namespace PresentationLayer.Form
 
             EButtonMenu.AddButtonOption(btnUsers);
             EButtonMenu.AddButtonOption(btnCompany);
+            EButtonMenu.AddButtonOption(btnMethodPayments);
+            EButtonMenu.AddButtonOption(btnDollarExchangeRate);
             FnVisibleButon();
         }
 
@@ -202,6 +247,18 @@ namespace PresentationLayer.Form
 
             EButtonMenu.AddButtonActiveOption(btnBrands, labelPath.Text);
             FnButonActive();
+        }
+
+        private void btnBuysMenu_Click(object sender, EventArgs e)
+        {
+            if (EButtonMenu.ListButtons.Count > 0)
+            {
+                FnHiddenButon();
+                EButtonMenu.ListButtons.Clear();
+            }
+
+            EButtonMenu.AddButtonOption(btnSuppliers);            
+            FnVisibleButon();
         }
     }
 }

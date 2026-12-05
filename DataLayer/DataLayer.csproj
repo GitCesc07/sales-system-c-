@@ -58,7 +58,12 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="DBrands.cs" />
+    <Compile Include="DCategories.cs" />
     <Compile Include="DPermissions.cs" />
+    <Compile Include="DStore.cs" />
+    <Compile Include="DSuppliers.cs" />
+    <Compile Include="DUnitOfMeasurements.cs" />
     <Compile Include="DUsers.cs" />
     <Compile Include="Connection.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />

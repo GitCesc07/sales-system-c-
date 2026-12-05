@@ -48,19 +48,20 @@ namespace PresentationLayer.Forms
                     dataGridViewUsers.Columns.Remove("btnDelete");
                 }
 
-                DataGridViewButtonColumn btnEditar = new DataGridViewButtonColumn();
-                btnEditar.Name = "btnEdit";
-                btnEditar.HeaderText = "Acción";
-                btnEditar.Text = "Editar";
-                btnEditar.UseColumnTextForButtonValue = true;
-                dataGridViewUsers.Columns.Add(btnEditar);
+                FnGenerateButtonGridView(
+                    "btnEdit",
+                    "Acción",
+                    "Editar",
+                    142, 202, 230,
+                    10, 9, 8);
 
-                DataGridViewButtonColumn btnEliminar = new DataGridViewButtonColumn();
-                btnEliminar.Name = "btnDelete";
-                btnEliminar.HeaderText = "Acción";
-                btnEliminar.Text = "Eliminar";
-                btnEliminar.UseColumnTextForButtonValue = true;
-                dataGridViewUsers.Columns.Add(btnEliminar);
+                FnGenerateButtonGridView(
+                    "btnDelete",
+                    "Acción",
+                    "Eliminar",
+                    238, 198, 202,
+                    218, 44, 56
+                    );
             }
 
         }
@@ -102,6 +103,22 @@ namespace PresentationLayer.Forms
                 CustomMessageBox.Show(Message, ClassRepeat.MessageShow, MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
 
+        }
+
+        private void FnGenerateButtonGridView(string Name, string Header, string Text, int R, int G, int B, int Rtext, int GText, int BText)
+        {
+            var button = new DataGridViewButtonColumn
+            {
+                Name = Name,
+                HeaderText = Header,
+                Text = Text,
+                UseColumnTextForButtonValue = true,
+                FlatStyle = FlatStyle.Flat
+            };
+
+            button.DefaultCellStyle.BackColor = Color.FromArgb(R, G, B);
+            button.DefaultCellStyle.ForeColor = Color.FromArgb(Rtext, GText, BText);
+            dataGridViewUsers.Columns.Add(button);
         }
 
         #endregion
