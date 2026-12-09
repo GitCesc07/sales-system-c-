@@ -58,6 +58,7 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="DCustomers.cs" />
     <Compile Include="DBrands.cs" />
     <Compile Include="DCategories.cs" />
     <Compile Include="DPermissions.cs" />

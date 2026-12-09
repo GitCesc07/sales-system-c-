@@ -153,7 +153,7 @@ namespace PresentationLayer.Form
             this.panelSideBar.Location = new System.Drawing.Point(0, 0);
             this.panelSideBar.Margin = new System.Windows.Forms.Padding(4);
             this.panelSideBar.Name = "panelSideBar";
-            this.panelSideBar.Size = new System.Drawing.Size(202, 814);
+            this.panelSideBar.Size = new System.Drawing.Size(202, 749);
             this.panelSideBar.TabIndex = 2;
             // 
             // panelMenu
@@ -169,7 +169,7 @@ namespace PresentationLayer.Form
             this.panelMenu.Dock = System.Windows.Forms.DockStyle.Fill;
             this.panelMenu.Location = new System.Drawing.Point(0, 76);
             this.panelMenu.Name = "panelMenu";
-            this.panelMenu.Size = new System.Drawing.Size(202, 700);
+            this.panelMenu.Size = new System.Drawing.Size(202, 635);
             this.panelMenu.TabIndex = 3;
             // 
             // btnCashRegisterMenu
@@ -279,7 +279,7 @@ namespace PresentationLayer.Form
             this.panelSidebarFooter.Controls.Add(this.pictureBoxUsers);
             this.panelSidebarFooter.Controls.Add(this.labelNameUser);
             this.panelSidebarFooter.Dock = System.Windows.Forms.DockStyle.Bottom;
-            this.panelSidebarFooter.Location = new System.Drawing.Point(0, 776);
+            this.panelSidebarFooter.Location = new System.Drawing.Point(0, 711);
             this.panelSidebarFooter.Margin = new System.Windows.Forms.Padding(4);
             this.panelSidebarFooter.Name = "panelSidebarFooter";
             this.panelSidebarFooter.Size = new System.Drawing.Size(202, 38);
@@ -327,7 +327,7 @@ namespace PresentationLayer.Form
             this.panelForms.Dock = System.Windows.Forms.DockStyle.Fill;
             this.panelForms.Location = new System.Drawing.Point(202, 95);
             this.panelForms.Name = "panelForms";
-            this.panelForms.Size = new System.Drawing.Size(1082, 719);
+            this.panelForms.Size = new System.Drawing.Size(1082, 654);
             this.panelForms.TabIndex = 4;
             // 
             // timerDatetime
@@ -410,6 +410,7 @@ namespace PresentationLayer.Form
             this.btnCategories.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.btnCategories.UseVisualStyleBackColor = false;
             this.btnCategories.Visible = false;
+            this.btnCategories.Click += new System.EventHandler(this.btnCategories_Click);
             // 
             // btnUnitOfMeasurements
             // 
@@ -426,6 +427,7 @@ namespace PresentationLayer.Form
             this.btnUnitOfMeasurements.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.btnUnitOfMeasurements.UseVisualStyleBackColor = false;
             this.btnUnitOfMeasurements.Visible = false;
+            this.btnUnitOfMeasurements.Click += new System.EventHandler(this.btnUnitOfMeasurements_Click);
             // 
             // btnStore
             // 
@@ -608,7 +610,7 @@ namespace PresentationLayer.Form
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 17F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.ButtonFace;
-            this.ClientSize = new System.Drawing.Size(1284, 814);
+            this.ClientSize = new System.Drawing.Size(1284, 749);
             this.Controls.Add(this.panelForms);
             this.Controls.Add(this.flowLayoutPanelSubHeader);
             this.Controls.Add(this.panelHeader);

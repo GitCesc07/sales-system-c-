@@ -97,11 +97,41 @@
     <Compile Include="Forms\Brands\FormBrands.Designer.cs">
       <DependentUpon>FormBrands.cs</DependentUpon>
     </Compile>
+    <Compile Include="Forms\Brands\FormNewBrand.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Brands\FormNewBrand.Designer.cs">
+      <DependentUpon>FormNewBrand.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Categories\FormCategories.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Categories\FormCategories.Designer.cs">
+      <DependentUpon>FormCategories.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Categories\FormNewCategory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Categories\FormNewCategory.Designer.cs">
+      <DependentUpon>FormNewCategory.cs</DependentUpon>
+    </Compile>
     <Compile Include="Forms\FormMain.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Forms\FormMain.Designer.cs">
       <DependentUpon>FormMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\UnitOfMeasurements\FormNewUnitOfMeasurements.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\UnitOfMeasurements\FormNewUnitOfMeasurements.Designer.cs">
+      <DependentUpon>FormNewUnitOfMeasurements.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\UnitOfMeasurements\FormUnitOfMeasurements.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\UnitOfMeasurements\FormUnitOfMeasurements.Designer.cs">
+      <DependentUpon>FormUnitOfMeasurements.cs</DependentUpon>
     </Compile>
     <Compile Include="Forms\Users\FormNewUser.cs">
       <SubType>Form</SubType>
@@ -126,8 +156,23 @@
     <EmbeddedResource Include="Forms\Brands\FormBrands.resx">
       <DependentUpon>FormBrands.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Brands\FormNewBrand.resx">
+      <DependentUpon>FormNewBrand.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Categories\FormCategories.resx">
+      <DependentUpon>FormCategories.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Categories\FormNewCategory.resx">
+      <DependentUpon>FormNewCategory.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Forms\FormMain.resx">
       <DependentUpon>FormMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\UnitOfMeasurements\FormNewUnitOfMeasurements.resx">
+      <DependentUpon>FormNewUnitOfMeasurements.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\UnitOfMeasurements\FormUnitOfMeasurements.resx">
+      <DependentUpon>FormUnitOfMeasurements.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\Users\FormNewUser.resx">
       <DependentUpon>FormNewUser.cs</DependentUpon>
@@ -320,5 +365,6 @@
   <ItemGroup>
     <None Include="Resources\currency-change.png" />
   </ItemGroup>
+  <ItemGroup />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

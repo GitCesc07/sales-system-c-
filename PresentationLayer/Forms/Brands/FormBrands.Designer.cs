@@ -29,20 +29,15 @@ namespace PresentationLayer.Forms.Brands
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle7 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle5 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle5 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle6 = new System.Windows.Forms.DataGridViewCellStyle();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormBrands));
-            this.dataGridViewUsers = new System.Windows.Forms.DataGridView();
+            this.dataGridViewBrands = new System.Windows.Forms.DataGridView();
             this.Id = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.NameUsers = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.NationalID = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.Email = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.TypeUser = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.NameBrands = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.State = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.CreationAt = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.panelHeader = new System.Windows.Forms.Panel();
@@ -53,106 +48,88 @@ namespace PresentationLayer.Forms.Brands
             this.textBox1 = new System.Windows.Forms.TextBox();
             this.panelContainer = new System.Windows.Forms.Panel();
             this.panelFooter = new System.Windows.Forms.Panel();
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridViewUsers)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridViewBrands)).BeginInit();
             this.panelHeader.SuspendLayout();
             this.panelSubHeader.SuspendLayout();
             this.panelContainer.SuspendLayout();
             this.SuspendLayout();
             // 
-            // dataGridViewUsers
+            // dataGridViewBrands
             // 
-            this.dataGridViewUsers.AllowUserToAddRows = false;
-            this.dataGridViewUsers.AllowUserToDeleteRows = false;
-            this.dataGridViewUsers.AllowUserToOrderColumns = true;
-            this.dataGridViewUsers.BackgroundColor = System.Drawing.Color.Azure;
-            this.dataGridViewUsers.CellBorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.None;
-            this.dataGridViewUsers.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dataGridViewUsers.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
+            this.dataGridViewBrands.AllowUserToAddRows = false;
+            this.dataGridViewBrands.AllowUserToDeleteRows = false;
+            this.dataGridViewBrands.AllowUserToOrderColumns = true;
+            this.dataGridViewBrands.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.dataGridViewBrands.BackgroundColor = System.Drawing.Color.Azure;
+            this.dataGridViewBrands.CellBorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.None;
+            this.dataGridViewBrands.ColumnHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.None;
+            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(142)))), ((int)(((byte)(202)))), ((int)(((byte)(230)))));
+            dataGridViewCellStyle1.Font = new System.Drawing.Font("Microsoft PhagsPa", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle1.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle1.Padding = new System.Windows.Forms.Padding(4);
+            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dataGridViewBrands.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
+            this.dataGridViewBrands.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dataGridViewBrands.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.Id,
-            this.NameUsers,
-            this.NationalID,
-            this.Email,
-            this.TypeUser,
+            this.NameBrands,
             this.State,
             this.CreationAt});
-            dataGridViewCellStyle7.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle7.BackColor = System.Drawing.SystemColors.Window;
-            dataGridViewCellStyle7.Font = new System.Drawing.Font("Microsoft PhagsPa", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle7.ForeColor = System.Drawing.SystemColors.ControlText;
-            dataGridViewCellStyle7.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle7.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle7.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.dataGridViewUsers.DefaultCellStyle = dataGridViewCellStyle7;
-            this.dataGridViewUsers.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.dataGridViewUsers.GridColor = System.Drawing.Color.WhiteSmoke;
-            this.dataGridViewUsers.Location = new System.Drawing.Point(0, 0);
-            this.dataGridViewUsers.Name = "dataGridViewUsers";
-            this.dataGridViewUsers.Size = new System.Drawing.Size(1264, 649);
-            this.dataGridViewUsers.TabIndex = 0;
+            dataGridViewCellStyle5.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle5.BackColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle5.Font = new System.Drawing.Font("Microsoft PhagsPa", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle5.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle5.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle5.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle5.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dataGridViewBrands.DefaultCellStyle = dataGridViewCellStyle5;
+            this.dataGridViewBrands.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dataGridViewBrands.EnableHeadersVisualStyles = false;
+            this.dataGridViewBrands.GridColor = System.Drawing.Color.WhiteSmoke;
+            this.dataGridViewBrands.Location = new System.Drawing.Point(0, 0);
+            this.dataGridViewBrands.Name = "dataGridViewBrands";
+            this.dataGridViewBrands.Size = new System.Drawing.Size(1264, 583);
+            this.dataGridViewBrands.TabIndex = 0;
+            this.dataGridViewBrands.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridViewBrands_CellContentClick);
+            this.dataGridViewBrands.CellDoubleClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridViewBrands_CellDoubleClick);
             // 
             // Id
             // 
             this.Id.HeaderText = "Id";
             this.Id.Name = "Id";
             // 
-            // NameUsers
-            // 
-            dataGridViewCellStyle1.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.NameUsers.DefaultCellStyle = dataGridViewCellStyle1;
-            this.NameUsers.HeaderText = "Usuario";
-            this.NameUsers.Name = "NameUsers";
-            this.NameUsers.Width = 240;
-            // 
-            // NationalID
+            // NameBrands
             // 
             dataGridViewCellStyle2.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.NationalID.DefaultCellStyle = dataGridViewCellStyle2;
-            this.NationalID.HeaderText = "N. Identidad";
-            this.NationalID.Name = "NationalID";
-            this.NationalID.Width = 160;
-            // 
-            // Email
-            // 
-            dataGridViewCellStyle3.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F);
-            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.Email.DefaultCellStyle = dataGridViewCellStyle3;
-            this.Email.HeaderText = "Correo";
-            this.Email.Name = "Email";
-            this.Email.Width = 240;
-            // 
-            // TypeUser
-            // 
-            dataGridViewCellStyle4.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F);
-            dataGridViewCellStyle4.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.TypeUser.DefaultCellStyle = dataGridViewCellStyle4;
-            this.TypeUser.HeaderText = "Rol";
-            this.TypeUser.Name = "TypeUser";
-            this.TypeUser.Width = 130;
+            this.NameBrands.DefaultCellStyle = dataGridViewCellStyle2;
+            this.NameBrands.HeaderText = "Marcas";
+            this.NameBrands.Name = "NameBrands";
             // 
             // State
             // 
-            dataGridViewCellStyle5.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F);
-            dataGridViewCellStyle5.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.State.DefaultCellStyle = dataGridViewCellStyle5;
+            dataGridViewCellStyle3.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F);
+            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.State.DefaultCellStyle = dataGridViewCellStyle3;
             this.State.HeaderText = "Estado";
             this.State.Name = "State";
             // 
             // CreationAt
             // 
-            dataGridViewCellStyle6.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F);
-            this.CreationAt.DefaultCellStyle = dataGridViewCellStyle6;
+            dataGridViewCellStyle4.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F);
+            this.CreationAt.DefaultCellStyle = dataGridViewCellStyle4;
             this.CreationAt.HeaderText = "F. Creación";
             this.CreationAt.Name = "CreationAt";
-            this.CreationAt.Width = 180;
             // 
             // panelHeader
             // 
             this.panelHeader.Controls.Add(this.label1);
             this.panelHeader.Controls.Add(this.btnNewBrand);
             this.panelHeader.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panelHeader.Location = new System.Drawing.Point(0, 30);
+            this.panelHeader.Location = new System.Drawing.Point(0, 0);
             this.panelHeader.Name = "panelHeader";
             this.panelHeader.Size = new System.Drawing.Size(1264, 36);
             this.panelHeader.TabIndex = 4;
@@ -187,13 +164,14 @@ namespace PresentationLayer.Forms.Brands
             this.btnNewBrand.Text = "&Nueva marca";
             this.btnNewBrand.TextImageRelation = System.Windows.Forms.TextImageRelation.TextBeforeImage;
             this.btnNewBrand.UseVisualStyleBackColor = false;
+            this.btnNewBrand.Click += new System.EventHandler(this.btnNewBrand_Click);
             // 
             // panelSubHeader
             // 
             this.panelSubHeader.Controls.Add(this.label2);
             this.panelSubHeader.Controls.Add(this.textBox1);
             this.panelSubHeader.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panelSubHeader.Location = new System.Drawing.Point(0, 0);
+            this.panelSubHeader.Location = new System.Drawing.Point(0, 36);
             this.panelSubHeader.Name = "panelSubHeader";
             this.panelSubHeader.Size = new System.Drawing.Size(1264, 30);
             this.panelSubHeader.TabIndex = 5;
@@ -222,11 +200,11 @@ namespace PresentationLayer.Forms.Brands
             // 
             // panelContainer
             // 
-            this.panelContainer.Controls.Add(this.dataGridViewUsers);
+            this.panelContainer.Controls.Add(this.dataGridViewBrands);
             this.panelContainer.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.panelContainer.Location = new System.Drawing.Point(0, 0);
+            this.panelContainer.Location = new System.Drawing.Point(0, 66);
             this.panelContainer.Name = "panelContainer";
-            this.panelContainer.Size = new System.Drawing.Size(1264, 649);
+            this.panelContainer.Size = new System.Drawing.Size(1264, 583);
             this.panelContainer.TabIndex = 7;
             // 
             // panelFooter
@@ -242,14 +220,16 @@ namespace PresentationLayer.Forms.Brands
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1264, 681);
-            this.Controls.Add(this.panelHeader);
-            this.Controls.Add(this.panelSubHeader);
             this.Controls.Add(this.panelContainer);
             this.Controls.Add(this.panelFooter);
+            this.Controls.Add(this.panelSubHeader);
+            this.Controls.Add(this.panelHeader);
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "FormBrands";
             this.Text = "Marcas";
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridViewUsers)).EndInit();
+            this.Load += new System.EventHandler(this.FormBrands_Load);
+            this.KeyDown += new System.Windows.Forms.KeyEventHandler(this.FormBrands_KeyDown);
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridViewBrands)).EndInit();
             this.panelHeader.ResumeLayout(false);
             this.panelSubHeader.ResumeLayout(false);
             this.panelSubHeader.PerformLayout();
@@ -260,14 +240,7 @@ namespace PresentationLayer.Forms.Brands
 
         #endregion
 
-        private System.Windows.Forms.DataGridView dataGridViewUsers;
-        private System.Windows.Forms.DataGridViewTextBoxColumn Id;
-        private System.Windows.Forms.DataGridViewTextBoxColumn NameUsers;
-        private System.Windows.Forms.DataGridViewTextBoxColumn NationalID;
-        private System.Windows.Forms.DataGridViewTextBoxColumn Email;
-        private System.Windows.Forms.DataGridViewTextBoxColumn TypeUser;
-        private System.Windows.Forms.DataGridViewTextBoxColumn State;
-        private System.Windows.Forms.DataGridViewTextBoxColumn CreationAt;
+        private System.Windows.Forms.DataGridView dataGridViewBrands;
         private System.Windows.Forms.Panel panelHeader;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Button btnNewBrand;
@@ -276,5 +249,9 @@ namespace PresentationLayer.Forms.Brands
         private System.Windows.Forms.TextBox textBox1;
         private System.Windows.Forms.Panel panelContainer;
         private System.Windows.Forms.Panel panelFooter;
+        private System.Windows.Forms.DataGridViewTextBoxColumn Id;
+        private System.Windows.Forms.DataGridViewTextBoxColumn NameBrands;
+        private System.Windows.Forms.DataGridViewTextBoxColumn State;
+        private System.Windows.Forms.DataGridViewTextBoxColumn CreationAt;
     }
 }

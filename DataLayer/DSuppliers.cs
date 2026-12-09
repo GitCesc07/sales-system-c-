@@ -19,7 +19,7 @@ namespace DataLayer
             {
                 try
                 {
-                    string Query = "SELECT Name, Address, City, Email, Phone, Cellular, Ruc, Contact, State, CreationAt, ModificationAt, CreatorUser, ModificationUser  FROM Suppliers";
+                    string Query = "SELECT Id, Name, Address, City, Email, Phone, Cellular, Ruc, Contact, State, CreationAt, ModificationAt, CreatorUser, ModificationUser  FROM Suppliers";
 
                     SqlCommand sqlCommand = new SqlCommand(Query, oConnection);
                     sqlCommand.CommandType = CommandType.Text;
@@ -102,9 +102,9 @@ namespace DataLayer
 
             try
             {
-                using (SqlConnection connertion = new SqlConnection(Connection.ConnectionString))
+                using (SqlConnection connetion = new SqlConnection(Connection.ConnectionString))
                 {
-                    SqlCommand sqlCommand = new SqlCommand("spUpdateSuppliers", connertion);
+                    SqlCommand sqlCommand = new SqlCommand("spUpdateSuppliers", connetion);
                     sqlCommand.Parameters.AddWithValue("Id", supplier.Id);
                     sqlCommand.Parameters.AddWithValue("Name", supplier.Name);
                     sqlCommand.Parameters.AddWithValue("Address", supplier.Address);
@@ -121,10 +121,40 @@ namespace DataLayer
                     sqlCommand.Parameters.Add("Message", SqlDbType.VarChar, 100).Direction = ParameterDirection.Output;
                     sqlCommand.CommandType = CommandType.StoredProcedure;
 
-                    connertion.Open();
+                    connetion.Open();
                     sqlCommand.ExecuteNonQuery();
 
-                    Result = Convert.ToBoolean(sqlCommand.Parameters[""].Value);
+                    Result = Convert.ToBoolean(sqlCommand.Parameters["Result"].Value);
+                    Message = sqlCommand.Parameters["Message"].Value.ToString();
+                }
+            }
+            catch (Exception ex)
+            {
+                Result = false;
+                Message = ex.Message;
+            }
+
+            return Result;
+        }
+        public bool Delete(ESuppliers supplier, out string Message)
+        {
+            Message = "";
+            bool Result = false;
+
+            try
+            {
+                using (SqlConnection connection = new SqlConnection(Connection.ConnectionString))
+                {
+                    SqlCommand sqlCommand = new SqlCommand("spDeleteSupplier", connection);
+                    sqlCommand.Parameters.AddWithValue("Id", supplier.Id);
+                    sqlCommand.Parameters.Add("Result", SqlDbType.BigInt).Direction = ParameterDirection.Output;
+                    sqlCommand.Parameters.Add("Message", SqlDbType.BigInt).Direction = ParameterDirection.Output;
+                    sqlCommand.CommandType = CommandType.StoredProcedure;
+
+                    connection.Open();
+                    sqlCommand.ExecuteNonQuery();
+
+                    Result = Convert.ToBoolean(sqlCommand.Parameters["Result"].Value);
                     Message = sqlCommand.Parameters["Message"].Value.ToString();
                 }
             }

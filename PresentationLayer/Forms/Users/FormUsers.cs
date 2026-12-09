@@ -66,7 +66,6 @@ namespace PresentationLayer.Forms
 
         }
         #endregion
-
         #region Functions
         private void FnOpenNewUser(EUsers user)
         {
@@ -80,7 +79,7 @@ namespace PresentationLayer.Forms
                 }
             }
         }
-        private void EliminarUsuario(int idUser)
+        private void DeleteUser(int idUser)
         {
             string Message = "";
 
@@ -188,7 +187,7 @@ namespace PresentationLayer.Forms
 
                 if (CustomMessageBox.Show($"¿Seguro deseas eliminar el usuario: {nombre}?", ClassRepeat.MessageShow, MessageBoxButtons.YesNo, MessageBoxIcon.Question, this) == DialogResult.Yes)
                 {
-                    EliminarUsuario(id);
+                    DeleteUser(id);
                 }
             }
             if (dataGridViewUsers.Columns[e.ColumnIndex].Name == "btnEdit")
@@ -243,7 +242,6 @@ namespace PresentationLayer.Forms
             {
                 CustomMessageBox.Show("Aún no hay registros en la base de datos", ClassRepeat.MessageShow, MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
-
         }
     }
 }

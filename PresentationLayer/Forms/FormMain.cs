@@ -3,6 +3,8 @@ using PresentationLayer.Class;
 using PresentationLayer.Components;
 using PresentationLayer.Forms;
 using PresentationLayer.Forms.Brands;
+using PresentationLayer.Forms.Categories;
+using PresentationLayer.Forms.UnitOfMeasurements;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -259,6 +261,40 @@ namespace PresentationLayer.Form
 
             EButtonMenu.AddButtonOption(btnSuppliers);            
             FnVisibleButon();
+        }
+
+        private void btnCategories_Click(object sender, EventArgs e)
+        {
+            FormCategories form = new FormCategories(CurrentUser);
+            CustomeOpenFormChild.OpenForm(form, panelForms);
+            FnClickOpenClosemenu();
+            labelPath.Text = "Categorías";
+
+            if (EButtonMenu.ListButtonsActive.Count > 0)
+            {
+                FnInactiveButon();
+                EButtonMenu.ListButtonsActive.Clear();
+            }
+
+            EButtonMenu.AddButtonActiveOption(btnCategories, labelPath.Text);
+            FnButonActive();
+        }
+
+        private void btnUnitOfMeasurements_Click(object sender, EventArgs e)
+        {
+            FormUnitOfMeasurements form = new FormUnitOfMeasurements(CurrentUser);
+            CustomeOpenFormChild.OpenForm(form, panelForms);
+            FnClickOpenClosemenu();
+            labelPath.Text = "Unidad de medida";
+
+            if (EButtonMenu.ListButtonsActive.Count > 0)
+            {
+                FnInactiveButon();
+                EButtonMenu.ListButtonsActive.Clear();
+            }
+
+            EButtonMenu.AddButtonActiveOption(btnUnitOfMeasurements, labelPath.Text);
+            FnButonActive();
         }
     }
 }

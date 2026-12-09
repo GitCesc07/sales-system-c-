@@ -155,6 +155,7 @@ namespace PresentationLayer.Forms
             this.dataGridViewUsers.AllowUserToAddRows = false;
             this.dataGridViewUsers.AllowUserToDeleteRows = false;
             this.dataGridViewUsers.AllowUserToOrderColumns = true;
+            this.dataGridViewUsers.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dataGridViewUsers.BackgroundColor = System.Drawing.Color.Azure;
             this.dataGridViewUsers.CellBorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.None;
             this.dataGridViewUsers.ColumnHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.None;
@@ -207,7 +208,6 @@ namespace PresentationLayer.Forms
             this.NameUsers.DefaultCellStyle = dataGridViewCellStyle2;
             this.NameUsers.HeaderText = "Usuario";
             this.NameUsers.Name = "NameUsers";
-            this.NameUsers.Width = 240;
             // 
             // NationalID
             // 
@@ -216,7 +216,6 @@ namespace PresentationLayer.Forms
             this.NationalID.DefaultCellStyle = dataGridViewCellStyle3;
             this.NationalID.HeaderText = "N. Identidad";
             this.NationalID.Name = "NationalID";
-            this.NationalID.Width = 140;
             // 
             // Email
             // 
@@ -225,7 +224,6 @@ namespace PresentationLayer.Forms
             this.Email.DefaultCellStyle = dataGridViewCellStyle4;
             this.Email.HeaderText = "Correo";
             this.Email.Name = "Email";
-            this.Email.Width = 240;
             // 
             // TypeUser
             // 
@@ -234,7 +232,6 @@ namespace PresentationLayer.Forms
             this.TypeUser.DefaultCellStyle = dataGridViewCellStyle5;
             this.TypeUser.HeaderText = "Rol";
             this.TypeUser.Name = "TypeUser";
-            this.TypeUser.Width = 130;
             // 
             // State
             // 
@@ -250,7 +247,6 @@ namespace PresentationLayer.Forms
             this.CreationAt.DefaultCellStyle = dataGridViewCellStyle7;
             this.CreationAt.HeaderText = "F. Creación";
             this.CreationAt.Name = "CreationAt";
-            this.CreationAt.Width = 180;
             // 
             // FormUsers
             // 

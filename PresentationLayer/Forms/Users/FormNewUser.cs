@@ -299,6 +299,7 @@ namespace PresentationLayer.Forms.Users
             txtPassword.Text = "";
             txtConfirmPassword.Text = "";
             txtTypeUser.Text = "";
+            comboBoxState.SelectedIndex = -1;
             checkBoxCompany.Checked = false;
             checkBoxCreateCompany.Checked = false;
             checkBoxEditCompany.Checked = false;
@@ -393,7 +394,6 @@ namespace PresentationLayer.Forms.Users
                 this.Text = "Modificación usuario";
                 labelHeader.Text = "Modifica tus usuario";
                 int IdUser = DataUser.Id;
-                txtName.Text = DataUser.Name;
                 txtName.Text = DataUser.Name;
                 maskedTextBoxNationalID.Text = DataUser.NationalID;
                 txtEmail.Text = DataUser.Email;
