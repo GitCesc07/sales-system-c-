@@ -4,6 +4,8 @@ using PresentationLayer.Components;
 using PresentationLayer.Forms;
 using PresentationLayer.Forms.Brands;
 using PresentationLayer.Forms.Categories;
+using PresentationLayer.Forms.Products;
+using PresentationLayer.Forms.Store;
 using PresentationLayer.Forms.UnitOfMeasurements;
 using System;
 using System.Collections.Generic;
@@ -294,6 +296,40 @@ namespace PresentationLayer.Form
             }
 
             EButtonMenu.AddButtonActiveOption(btnUnitOfMeasurements, labelPath.Text);
+            FnButonActive();
+        }
+
+        private void btnStore_Click(object sender, EventArgs e)
+        {
+            FormStore form = new FormStore(CurrentUser);
+            CustomeOpenFormChild.OpenForm(form, panelForms);
+            FnClickOpenClosemenu();
+            labelPath.Text = "Bodega";
+
+            if (EButtonMenu.ListButtonsActive.Count > 0)
+            {
+                FnInactiveButon();
+                EButtonMenu.ListButtonsActive.Clear();
+            }
+
+            EButtonMenu.AddButtonActiveOption(btnStore, labelPath.Text);
+            FnButonActive();
+        }
+
+        private void btnProducts_Click(object sender, EventArgs e)
+        {
+            FormProducts form = new FormProducts(CurrentUser);
+            CustomeOpenFormChild.OpenForm(form, panelForms);
+            FnClickOpenClosemenu();
+            labelPath.Text = "Producto";
+
+            if (EButtonMenu.ListButtonsActive.Count > 0)
+            {
+                FnInactiveButon();
+                EButtonMenu.ListButtonsActive.Clear();
+            }
+
+            EButtonMenu.AddButtonActiveOption(btnProducts, labelPath.Text);
             FnButonActive();
         }
     }

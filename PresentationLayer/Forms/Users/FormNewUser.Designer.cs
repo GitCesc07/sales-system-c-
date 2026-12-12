@@ -448,7 +448,7 @@ namespace PresentationLayer.Forms.Users
             this.checkBoxCreateCompany.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkBoxCreateCompany.Location = new System.Drawing.Point(3, 3);
             this.checkBoxCreateCompany.Name = "checkBoxCreateCompany";
-            this.checkBoxCreateCompany.Size = new System.Drawing.Size(53, 20);
+            this.checkBoxCreateCompany.Size = new System.Drawing.Size(54, 20);
             this.checkBoxCreateCompany.TabIndex = 0;
             this.checkBoxCreateCompany.Text = "Crear";
             this.checkBoxCreateCompany.UseVisualStyleBackColor = true;
@@ -457,9 +457,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxEditCompany.AutoSize = true;
             this.checkBoxEditCompany.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxEditCompany.Location = new System.Drawing.Point(62, 3);
+            this.checkBoxEditCompany.Location = new System.Drawing.Point(63, 3);
             this.checkBoxEditCompany.Name = "checkBoxEditCompany";
-            this.checkBoxEditCompany.Size = new System.Drawing.Size(77, 20);
+            this.checkBoxEditCompany.Size = new System.Drawing.Size(78, 20);
             this.checkBoxEditCompany.TabIndex = 1;
             this.checkBoxEditCompany.Text = "Modificar";
             this.checkBoxEditCompany.UseVisualStyleBackColor = true;
@@ -470,7 +470,7 @@ namespace PresentationLayer.Forms.Users
             this.checkBoxCompany.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkBoxCompany.Location = new System.Drawing.Point(4, 525);
             this.checkBoxCompany.Name = "checkBoxCompany";
-            this.checkBoxCompany.Size = new System.Drawing.Size(70, 20);
+            this.checkBoxCompany.Size = new System.Drawing.Size(71, 20);
             this.checkBoxCompany.TabIndex = 34;
             this.checkBoxCompany.Text = "Empresa";
             this.checkBoxCompany.UseVisualStyleBackColor = true;
@@ -492,7 +492,7 @@ namespace PresentationLayer.Forms.Users
             this.checkBoxOpenCashRegister.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkBoxOpenCashRegister.Location = new System.Drawing.Point(3, 3);
             this.checkBoxOpenCashRegister.Name = "checkBoxOpenCashRegister";
-            this.checkBoxOpenCashRegister.Size = new System.Drawing.Size(52, 20);
+            this.checkBoxOpenCashRegister.Size = new System.Drawing.Size(53, 20);
             this.checkBoxOpenCashRegister.TabIndex = 0;
             this.checkBoxOpenCashRegister.Text = "Abrir";
             this.checkBoxOpenCashRegister.UseVisualStyleBackColor = true;
@@ -501,9 +501,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxCloseCashRegister.AutoSize = true;
             this.checkBoxCloseCashRegister.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxCloseCashRegister.Location = new System.Drawing.Point(61, 3);
+            this.checkBoxCloseCashRegister.Location = new System.Drawing.Point(62, 3);
             this.checkBoxCloseCashRegister.Name = "checkBoxCloseCashRegister";
-            this.checkBoxCloseCashRegister.Size = new System.Drawing.Size(57, 20);
+            this.checkBoxCloseCashRegister.Size = new System.Drawing.Size(58, 20);
             this.checkBoxCloseCashRegister.TabIndex = 1;
             this.checkBoxCloseCashRegister.Text = "Cerrar";
             this.checkBoxCloseCashRegister.UseVisualStyleBackColor = true;
@@ -514,7 +514,7 @@ namespace PresentationLayer.Forms.Users
             this.checkBoxCashRegister.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkBoxCashRegister.Location = new System.Drawing.Point(4, 494);
             this.checkBoxCashRegister.Name = "checkBoxCashRegister";
-            this.checkBoxCashRegister.Size = new System.Drawing.Size(48, 20);
+            this.checkBoxCashRegister.Size = new System.Drawing.Size(49, 20);
             this.checkBoxCashRegister.TabIndex = 16;
             this.checkBoxCashRegister.Text = "Caja";
             this.checkBoxCashRegister.UseVisualStyleBackColor = true;
@@ -538,7 +538,7 @@ namespace PresentationLayer.Forms.Users
             this.checkBoxCreateCustomersBalance.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkBoxCreateCustomersBalance.Location = new System.Drawing.Point(3, 3);
             this.checkBoxCreateCustomersBalance.Name = "checkBoxCreateCustomersBalance";
-            this.checkBoxCreateCustomersBalance.Size = new System.Drawing.Size(53, 20);
+            this.checkBoxCreateCustomersBalance.Size = new System.Drawing.Size(54, 20);
             this.checkBoxCreateCustomersBalance.TabIndex = 0;
             this.checkBoxCreateCustomersBalance.Text = "Crear";
             this.checkBoxCreateCustomersBalance.UseVisualStyleBackColor = true;
@@ -547,9 +547,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxEditCustomersBalance.AutoSize = true;
             this.checkBoxEditCustomersBalance.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxEditCustomersBalance.Location = new System.Drawing.Point(62, 3);
+            this.checkBoxEditCustomersBalance.Location = new System.Drawing.Point(63, 3);
             this.checkBoxEditCustomersBalance.Name = "checkBoxEditCustomersBalance";
-            this.checkBoxEditCustomersBalance.Size = new System.Drawing.Size(77, 20);
+            this.checkBoxEditCustomersBalance.Size = new System.Drawing.Size(78, 20);
             this.checkBoxEditCustomersBalance.TabIndex = 1;
             this.checkBoxEditCustomersBalance.Text = "Modificar";
             this.checkBoxEditCustomersBalance.UseVisualStyleBackColor = true;
@@ -558,9 +558,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxDeleteCustomersBalance.AutoSize = true;
             this.checkBoxDeleteCustomersBalance.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxDeleteCustomersBalance.Location = new System.Drawing.Point(145, 3);
+            this.checkBoxDeleteCustomersBalance.Location = new System.Drawing.Point(147, 3);
             this.checkBoxDeleteCustomersBalance.Name = "checkBoxDeleteCustomersBalance";
-            this.checkBoxDeleteCustomersBalance.Size = new System.Drawing.Size(68, 20);
+            this.checkBoxDeleteCustomersBalance.Size = new System.Drawing.Size(69, 20);
             this.checkBoxDeleteCustomersBalance.TabIndex = 2;
             this.checkBoxDeleteCustomersBalance.Text = "Eliminar";
             this.checkBoxDeleteCustomersBalance.UseVisualStyleBackColor = true;
@@ -569,9 +569,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxReportCustomersBalance.AutoSize = true;
             this.checkBoxReportCustomersBalance.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxReportCustomersBalance.Location = new System.Drawing.Point(219, 3);
+            this.checkBoxReportCustomersBalance.Location = new System.Drawing.Point(222, 3);
             this.checkBoxReportCustomersBalance.Name = "checkBoxReportCustomersBalance";
-            this.checkBoxReportCustomersBalance.Size = new System.Drawing.Size(67, 20);
+            this.checkBoxReportCustomersBalance.Size = new System.Drawing.Size(68, 20);
             this.checkBoxReportCustomersBalance.TabIndex = 3;
             this.checkBoxReportCustomersBalance.Text = "Reporte";
             this.checkBoxReportCustomersBalance.UseVisualStyleBackColor = true;
@@ -582,7 +582,7 @@ namespace PresentationLayer.Forms.Users
             this.checkBoxCustomersBalance.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkBoxCustomersBalance.Location = new System.Drawing.Point(4, 463);
             this.checkBoxCustomersBalance.Name = "checkBoxCustomersBalance";
-            this.checkBoxCustomersBalance.Size = new System.Drawing.Size(126, 20);
+            this.checkBoxCustomersBalance.Size = new System.Drawing.Size(127, 20);
             this.checkBoxCustomersBalance.TabIndex = 15;
             this.checkBoxCustomersBalance.Text = "Cuentas por cobrar";
             this.checkBoxCustomersBalance.UseVisualStyleBackColor = true;
@@ -606,7 +606,7 @@ namespace PresentationLayer.Forms.Users
             this.checkBoxCreateSuppliersBalance.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkBoxCreateSuppliersBalance.Location = new System.Drawing.Point(3, 3);
             this.checkBoxCreateSuppliersBalance.Name = "checkBoxCreateSuppliersBalance";
-            this.checkBoxCreateSuppliersBalance.Size = new System.Drawing.Size(53, 20);
+            this.checkBoxCreateSuppliersBalance.Size = new System.Drawing.Size(54, 20);
             this.checkBoxCreateSuppliersBalance.TabIndex = 0;
             this.checkBoxCreateSuppliersBalance.Text = "Crear";
             this.checkBoxCreateSuppliersBalance.UseVisualStyleBackColor = true;
@@ -615,9 +615,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxEditSuppliersBalance.AutoSize = true;
             this.checkBoxEditSuppliersBalance.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxEditSuppliersBalance.Location = new System.Drawing.Point(62, 3);
+            this.checkBoxEditSuppliersBalance.Location = new System.Drawing.Point(63, 3);
             this.checkBoxEditSuppliersBalance.Name = "checkBoxEditSuppliersBalance";
-            this.checkBoxEditSuppliersBalance.Size = new System.Drawing.Size(77, 20);
+            this.checkBoxEditSuppliersBalance.Size = new System.Drawing.Size(78, 20);
             this.checkBoxEditSuppliersBalance.TabIndex = 1;
             this.checkBoxEditSuppliersBalance.Text = "Modificar";
             this.checkBoxEditSuppliersBalance.UseVisualStyleBackColor = true;
@@ -626,9 +626,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxDeleteSuppliersBalance.AutoSize = true;
             this.checkBoxDeleteSuppliersBalance.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxDeleteSuppliersBalance.Location = new System.Drawing.Point(145, 3);
+            this.checkBoxDeleteSuppliersBalance.Location = new System.Drawing.Point(147, 3);
             this.checkBoxDeleteSuppliersBalance.Name = "checkBoxDeleteSuppliersBalance";
-            this.checkBoxDeleteSuppliersBalance.Size = new System.Drawing.Size(68, 20);
+            this.checkBoxDeleteSuppliersBalance.Size = new System.Drawing.Size(69, 20);
             this.checkBoxDeleteSuppliersBalance.TabIndex = 2;
             this.checkBoxDeleteSuppliersBalance.Text = "Eliminar";
             this.checkBoxDeleteSuppliersBalance.UseVisualStyleBackColor = true;
@@ -637,9 +637,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxReportSuppliersBalance.AutoSize = true;
             this.checkBoxReportSuppliersBalance.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxReportSuppliersBalance.Location = new System.Drawing.Point(219, 3);
+            this.checkBoxReportSuppliersBalance.Location = new System.Drawing.Point(222, 3);
             this.checkBoxReportSuppliersBalance.Name = "checkBoxReportSuppliersBalance";
-            this.checkBoxReportSuppliersBalance.Size = new System.Drawing.Size(67, 20);
+            this.checkBoxReportSuppliersBalance.Size = new System.Drawing.Size(68, 20);
             this.checkBoxReportSuppliersBalance.TabIndex = 3;
             this.checkBoxReportSuppliersBalance.Text = "Reporte";
             this.checkBoxReportSuppliersBalance.UseVisualStyleBackColor = true;
@@ -650,7 +650,7 @@ namespace PresentationLayer.Forms.Users
             this.checkBoxSuppliersBalance.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkBoxSuppliersBalance.Location = new System.Drawing.Point(4, 432);
             this.checkBoxSuppliersBalance.Name = "checkBoxSuppliersBalance";
-            this.checkBoxSuppliersBalance.Size = new System.Drawing.Size(122, 20);
+            this.checkBoxSuppliersBalance.Size = new System.Drawing.Size(123, 20);
             this.checkBoxSuppliersBalance.TabIndex = 14;
             this.checkBoxSuppliersBalance.Text = "Cuentas por pagar";
             this.checkBoxSuppliersBalance.UseVisualStyleBackColor = true;
@@ -671,7 +671,7 @@ namespace PresentationLayer.Forms.Users
             this.checkBoxReportKardex.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkBoxReportKardex.Location = new System.Drawing.Point(3, 3);
             this.checkBoxReportKardex.Name = "checkBoxReportKardex";
-            this.checkBoxReportKardex.Size = new System.Drawing.Size(72, 20);
+            this.checkBoxReportKardex.Size = new System.Drawing.Size(73, 20);
             this.checkBoxReportKardex.TabIndex = 0;
             this.checkBoxReportKardex.Text = "Reportes";
             this.checkBoxReportKardex.UseVisualStyleBackColor = true;
@@ -682,7 +682,7 @@ namespace PresentationLayer.Forms.Users
             this.checkBoxKardex.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkBoxKardex.Location = new System.Drawing.Point(4, 401);
             this.checkBoxKardex.Name = "checkBoxKardex";
-            this.checkBoxKardex.Size = new System.Drawing.Size(62, 20);
+            this.checkBoxKardex.Size = new System.Drawing.Size(63, 20);
             this.checkBoxKardex.TabIndex = 13;
             this.checkBoxKardex.Text = "Kardex";
             this.checkBoxKardex.UseVisualStyleBackColor = true;
@@ -706,7 +706,7 @@ namespace PresentationLayer.Forms.Users
             this.checkBoxCreateInventory.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkBoxCreateInventory.Location = new System.Drawing.Point(3, 3);
             this.checkBoxCreateInventory.Name = "checkBoxCreateInventory";
-            this.checkBoxCreateInventory.Size = new System.Drawing.Size(53, 20);
+            this.checkBoxCreateInventory.Size = new System.Drawing.Size(54, 20);
             this.checkBoxCreateInventory.TabIndex = 0;
             this.checkBoxCreateInventory.Text = "Crear";
             this.checkBoxCreateInventory.UseVisualStyleBackColor = true;
@@ -715,9 +715,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxEditInventory.AutoSize = true;
             this.checkBoxEditInventory.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxEditInventory.Location = new System.Drawing.Point(62, 3);
+            this.checkBoxEditInventory.Location = new System.Drawing.Point(63, 3);
             this.checkBoxEditInventory.Name = "checkBoxEditInventory";
-            this.checkBoxEditInventory.Size = new System.Drawing.Size(77, 20);
+            this.checkBoxEditInventory.Size = new System.Drawing.Size(78, 20);
             this.checkBoxEditInventory.TabIndex = 1;
             this.checkBoxEditInventory.Text = "Modificar";
             this.checkBoxEditInventory.UseVisualStyleBackColor = true;
@@ -726,9 +726,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxDeleteInventory.AutoSize = true;
             this.checkBoxDeleteInventory.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxDeleteInventory.Location = new System.Drawing.Point(145, 3);
+            this.checkBoxDeleteInventory.Location = new System.Drawing.Point(147, 3);
             this.checkBoxDeleteInventory.Name = "checkBoxDeleteInventory";
-            this.checkBoxDeleteInventory.Size = new System.Drawing.Size(68, 20);
+            this.checkBoxDeleteInventory.Size = new System.Drawing.Size(69, 20);
             this.checkBoxDeleteInventory.TabIndex = 2;
             this.checkBoxDeleteInventory.Text = "Eliminar";
             this.checkBoxDeleteInventory.UseVisualStyleBackColor = true;
@@ -737,9 +737,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxReportInventory.AutoSize = true;
             this.checkBoxReportInventory.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxReportInventory.Location = new System.Drawing.Point(219, 3);
+            this.checkBoxReportInventory.Location = new System.Drawing.Point(222, 3);
             this.checkBoxReportInventory.Name = "checkBoxReportInventory";
-            this.checkBoxReportInventory.Size = new System.Drawing.Size(67, 20);
+            this.checkBoxReportInventory.Size = new System.Drawing.Size(68, 20);
             this.checkBoxReportInventory.TabIndex = 3;
             this.checkBoxReportInventory.Text = "Reporte";
             this.checkBoxReportInventory.UseVisualStyleBackColor = true;
@@ -750,7 +750,7 @@ namespace PresentationLayer.Forms.Users
             this.checkBoxInventories.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkBoxInventories.Location = new System.Drawing.Point(4, 370);
             this.checkBoxInventories.Name = "checkBoxInventories";
-            this.checkBoxInventories.Size = new System.Drawing.Size(79, 20);
+            this.checkBoxInventories.Size = new System.Drawing.Size(80, 20);
             this.checkBoxInventories.TabIndex = 12;
             this.checkBoxInventories.Text = "Inventario";
             this.checkBoxInventories.UseVisualStyleBackColor = true;
@@ -774,7 +774,7 @@ namespace PresentationLayer.Forms.Users
             this.checkBoxCreateSale.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkBoxCreateSale.Location = new System.Drawing.Point(3, 3);
             this.checkBoxCreateSale.Name = "checkBoxCreateSale";
-            this.checkBoxCreateSale.Size = new System.Drawing.Size(53, 20);
+            this.checkBoxCreateSale.Size = new System.Drawing.Size(54, 20);
             this.checkBoxCreateSale.TabIndex = 0;
             this.checkBoxCreateSale.Text = "Crear";
             this.checkBoxCreateSale.UseVisualStyleBackColor = true;
@@ -783,9 +783,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxEditSale.AutoSize = true;
             this.checkBoxEditSale.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxEditSale.Location = new System.Drawing.Point(62, 3);
+            this.checkBoxEditSale.Location = new System.Drawing.Point(63, 3);
             this.checkBoxEditSale.Name = "checkBoxEditSale";
-            this.checkBoxEditSale.Size = new System.Drawing.Size(77, 20);
+            this.checkBoxEditSale.Size = new System.Drawing.Size(78, 20);
             this.checkBoxEditSale.TabIndex = 1;
             this.checkBoxEditSale.Text = "Modificar";
             this.checkBoxEditSale.UseVisualStyleBackColor = true;
@@ -794,9 +794,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxDeleteSale.AutoSize = true;
             this.checkBoxDeleteSale.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxDeleteSale.Location = new System.Drawing.Point(145, 3);
+            this.checkBoxDeleteSale.Location = new System.Drawing.Point(147, 3);
             this.checkBoxDeleteSale.Name = "checkBoxDeleteSale";
-            this.checkBoxDeleteSale.Size = new System.Drawing.Size(68, 20);
+            this.checkBoxDeleteSale.Size = new System.Drawing.Size(69, 20);
             this.checkBoxDeleteSale.TabIndex = 2;
             this.checkBoxDeleteSale.Text = "Eliminar";
             this.checkBoxDeleteSale.UseVisualStyleBackColor = true;
@@ -805,9 +805,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxReportSale.AutoSize = true;
             this.checkBoxReportSale.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxReportSale.Location = new System.Drawing.Point(219, 3);
+            this.checkBoxReportSale.Location = new System.Drawing.Point(222, 3);
             this.checkBoxReportSale.Name = "checkBoxReportSale";
-            this.checkBoxReportSale.Size = new System.Drawing.Size(67, 20);
+            this.checkBoxReportSale.Size = new System.Drawing.Size(68, 20);
             this.checkBoxReportSale.TabIndex = 3;
             this.checkBoxReportSale.Text = "Reporte";
             this.checkBoxReportSale.UseVisualStyleBackColor = true;
@@ -818,7 +818,7 @@ namespace PresentationLayer.Forms.Users
             this.checkBoxSales.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkBoxSales.Location = new System.Drawing.Point(4, 340);
             this.checkBoxSales.Name = "checkBoxSales";
-            this.checkBoxSales.Size = new System.Drawing.Size(61, 20);
+            this.checkBoxSales.Size = new System.Drawing.Size(62, 20);
             this.checkBoxSales.TabIndex = 11;
             this.checkBoxSales.Text = "Ventas";
             this.checkBoxSales.UseVisualStyleBackColor = true;
@@ -842,7 +842,7 @@ namespace PresentationLayer.Forms.Users
             this.checkBoxCreateBuy.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkBoxCreateBuy.Location = new System.Drawing.Point(3, 3);
             this.checkBoxCreateBuy.Name = "checkBoxCreateBuy";
-            this.checkBoxCreateBuy.Size = new System.Drawing.Size(53, 20);
+            this.checkBoxCreateBuy.Size = new System.Drawing.Size(54, 20);
             this.checkBoxCreateBuy.TabIndex = 0;
             this.checkBoxCreateBuy.Text = "Crear";
             this.checkBoxCreateBuy.UseVisualStyleBackColor = true;
@@ -851,9 +851,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxEditBuy.AutoSize = true;
             this.checkBoxEditBuy.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxEditBuy.Location = new System.Drawing.Point(62, 3);
+            this.checkBoxEditBuy.Location = new System.Drawing.Point(63, 3);
             this.checkBoxEditBuy.Name = "checkBoxEditBuy";
-            this.checkBoxEditBuy.Size = new System.Drawing.Size(77, 20);
+            this.checkBoxEditBuy.Size = new System.Drawing.Size(78, 20);
             this.checkBoxEditBuy.TabIndex = 1;
             this.checkBoxEditBuy.Text = "Modificar";
             this.checkBoxEditBuy.UseVisualStyleBackColor = true;
@@ -862,9 +862,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxDeleteBuy.AutoSize = true;
             this.checkBoxDeleteBuy.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxDeleteBuy.Location = new System.Drawing.Point(145, 3);
+            this.checkBoxDeleteBuy.Location = new System.Drawing.Point(147, 3);
             this.checkBoxDeleteBuy.Name = "checkBoxDeleteBuy";
-            this.checkBoxDeleteBuy.Size = new System.Drawing.Size(68, 20);
+            this.checkBoxDeleteBuy.Size = new System.Drawing.Size(69, 20);
             this.checkBoxDeleteBuy.TabIndex = 2;
             this.checkBoxDeleteBuy.Text = "Eliminar";
             this.checkBoxDeleteBuy.UseVisualStyleBackColor = true;
@@ -873,9 +873,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxReportBuy.AutoSize = true;
             this.checkBoxReportBuy.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxReportBuy.Location = new System.Drawing.Point(219, 3);
+            this.checkBoxReportBuy.Location = new System.Drawing.Point(222, 3);
             this.checkBoxReportBuy.Name = "checkBoxReportBuy";
-            this.checkBoxReportBuy.Size = new System.Drawing.Size(67, 20);
+            this.checkBoxReportBuy.Size = new System.Drawing.Size(68, 20);
             this.checkBoxReportBuy.TabIndex = 3;
             this.checkBoxReportBuy.Text = "Reporte";
             this.checkBoxReportBuy.UseVisualStyleBackColor = true;
@@ -886,7 +886,7 @@ namespace PresentationLayer.Forms.Users
             this.checkBoxBuys.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkBoxBuys.Location = new System.Drawing.Point(4, 309);
             this.checkBoxBuys.Name = "checkBoxBuys";
-            this.checkBoxBuys.Size = new System.Drawing.Size(72, 20);
+            this.checkBoxBuys.Size = new System.Drawing.Size(73, 20);
             this.checkBoxBuys.TabIndex = 10;
             this.checkBoxBuys.Text = "Compras";
             this.checkBoxBuys.UseVisualStyleBackColor = true;
@@ -910,7 +910,7 @@ namespace PresentationLayer.Forms.Users
             this.checkBoxCreateCustomer.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkBoxCreateCustomer.Location = new System.Drawing.Point(3, 3);
             this.checkBoxCreateCustomer.Name = "checkBoxCreateCustomer";
-            this.checkBoxCreateCustomer.Size = new System.Drawing.Size(53, 20);
+            this.checkBoxCreateCustomer.Size = new System.Drawing.Size(54, 20);
             this.checkBoxCreateCustomer.TabIndex = 0;
             this.checkBoxCreateCustomer.Text = "Crear";
             this.checkBoxCreateCustomer.UseVisualStyleBackColor = true;
@@ -919,9 +919,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxEditCustomer.AutoSize = true;
             this.checkBoxEditCustomer.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxEditCustomer.Location = new System.Drawing.Point(62, 3);
+            this.checkBoxEditCustomer.Location = new System.Drawing.Point(63, 3);
             this.checkBoxEditCustomer.Name = "checkBoxEditCustomer";
-            this.checkBoxEditCustomer.Size = new System.Drawing.Size(77, 20);
+            this.checkBoxEditCustomer.Size = new System.Drawing.Size(78, 20);
             this.checkBoxEditCustomer.TabIndex = 1;
             this.checkBoxEditCustomer.Text = "Modificar";
             this.checkBoxEditCustomer.UseVisualStyleBackColor = true;
@@ -930,9 +930,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxDeleteCustomer.AutoSize = true;
             this.checkBoxDeleteCustomer.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxDeleteCustomer.Location = new System.Drawing.Point(145, 3);
+            this.checkBoxDeleteCustomer.Location = new System.Drawing.Point(147, 3);
             this.checkBoxDeleteCustomer.Name = "checkBoxDeleteCustomer";
-            this.checkBoxDeleteCustomer.Size = new System.Drawing.Size(68, 20);
+            this.checkBoxDeleteCustomer.Size = new System.Drawing.Size(69, 20);
             this.checkBoxDeleteCustomer.TabIndex = 2;
             this.checkBoxDeleteCustomer.Text = "Eliminar";
             this.checkBoxDeleteCustomer.UseVisualStyleBackColor = true;
@@ -941,9 +941,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxReportCustomer.AutoSize = true;
             this.checkBoxReportCustomer.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxReportCustomer.Location = new System.Drawing.Point(219, 3);
+            this.checkBoxReportCustomer.Location = new System.Drawing.Point(222, 3);
             this.checkBoxReportCustomer.Name = "checkBoxReportCustomer";
-            this.checkBoxReportCustomer.Size = new System.Drawing.Size(67, 20);
+            this.checkBoxReportCustomer.Size = new System.Drawing.Size(68, 20);
             this.checkBoxReportCustomer.TabIndex = 3;
             this.checkBoxReportCustomer.Text = "Reporte";
             this.checkBoxReportCustomer.UseVisualStyleBackColor = true;
@@ -954,7 +954,7 @@ namespace PresentationLayer.Forms.Users
             this.checkBoxCustomers.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkBoxCustomers.Location = new System.Drawing.Point(4, 278);
             this.checkBoxCustomers.Name = "checkBoxCustomers";
-            this.checkBoxCustomers.Size = new System.Drawing.Size(67, 20);
+            this.checkBoxCustomers.Size = new System.Drawing.Size(68, 20);
             this.checkBoxCustomers.TabIndex = 9;
             this.checkBoxCustomers.Text = "Clientes";
             this.checkBoxCustomers.UseVisualStyleBackColor = true;
@@ -978,7 +978,7 @@ namespace PresentationLayer.Forms.Users
             this.checkBoxCreateSupplier.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkBoxCreateSupplier.Location = new System.Drawing.Point(3, 3);
             this.checkBoxCreateSupplier.Name = "checkBoxCreateSupplier";
-            this.checkBoxCreateSupplier.Size = new System.Drawing.Size(53, 20);
+            this.checkBoxCreateSupplier.Size = new System.Drawing.Size(54, 20);
             this.checkBoxCreateSupplier.TabIndex = 0;
             this.checkBoxCreateSupplier.Text = "Crear";
             this.checkBoxCreateSupplier.UseVisualStyleBackColor = true;
@@ -987,9 +987,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxEditSupplier.AutoSize = true;
             this.checkBoxEditSupplier.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxEditSupplier.Location = new System.Drawing.Point(62, 3);
+            this.checkBoxEditSupplier.Location = new System.Drawing.Point(63, 3);
             this.checkBoxEditSupplier.Name = "checkBoxEditSupplier";
-            this.checkBoxEditSupplier.Size = new System.Drawing.Size(77, 20);
+            this.checkBoxEditSupplier.Size = new System.Drawing.Size(78, 20);
             this.checkBoxEditSupplier.TabIndex = 1;
             this.checkBoxEditSupplier.Text = "Modificar";
             this.checkBoxEditSupplier.UseVisualStyleBackColor = true;
@@ -998,9 +998,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxDeleteSupplier.AutoSize = true;
             this.checkBoxDeleteSupplier.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxDeleteSupplier.Location = new System.Drawing.Point(145, 3);
+            this.checkBoxDeleteSupplier.Location = new System.Drawing.Point(147, 3);
             this.checkBoxDeleteSupplier.Name = "checkBoxDeleteSupplier";
-            this.checkBoxDeleteSupplier.Size = new System.Drawing.Size(68, 20);
+            this.checkBoxDeleteSupplier.Size = new System.Drawing.Size(69, 20);
             this.checkBoxDeleteSupplier.TabIndex = 2;
             this.checkBoxDeleteSupplier.Text = "Eliminar";
             this.checkBoxDeleteSupplier.UseVisualStyleBackColor = true;
@@ -1009,9 +1009,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxReportSupplier.AutoSize = true;
             this.checkBoxReportSupplier.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxReportSupplier.Location = new System.Drawing.Point(219, 3);
+            this.checkBoxReportSupplier.Location = new System.Drawing.Point(222, 3);
             this.checkBoxReportSupplier.Name = "checkBoxReportSupplier";
-            this.checkBoxReportSupplier.Size = new System.Drawing.Size(67, 20);
+            this.checkBoxReportSupplier.Size = new System.Drawing.Size(68, 20);
             this.checkBoxReportSupplier.TabIndex = 3;
             this.checkBoxReportSupplier.Text = "Reporte";
             this.checkBoxReportSupplier.UseVisualStyleBackColor = true;
@@ -1022,7 +1022,7 @@ namespace PresentationLayer.Forms.Users
             this.checkBoxSuppliers.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkBoxSuppliers.Location = new System.Drawing.Point(4, 247);
             this.checkBoxSuppliers.Name = "checkBoxSuppliers";
-            this.checkBoxSuppliers.Size = new System.Drawing.Size(91, 20);
+            this.checkBoxSuppliers.Size = new System.Drawing.Size(92, 20);
             this.checkBoxSuppliers.TabIndex = 8;
             this.checkBoxSuppliers.Text = "Proveedores";
             this.checkBoxSuppliers.UseVisualStyleBackColor = true;
@@ -1045,7 +1045,7 @@ namespace PresentationLayer.Forms.Users
             this.checkBoxCreateProducts.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkBoxCreateProducts.Location = new System.Drawing.Point(3, 3);
             this.checkBoxCreateProducts.Name = "checkBoxCreateProducts";
-            this.checkBoxCreateProducts.Size = new System.Drawing.Size(53, 20);
+            this.checkBoxCreateProducts.Size = new System.Drawing.Size(54, 20);
             this.checkBoxCreateProducts.TabIndex = 0;
             this.checkBoxCreateProducts.Text = "Crear";
             this.checkBoxCreateProducts.UseVisualStyleBackColor = true;
@@ -1054,9 +1054,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxEditProducts.AutoSize = true;
             this.checkBoxEditProducts.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxEditProducts.Location = new System.Drawing.Point(62, 3);
+            this.checkBoxEditProducts.Location = new System.Drawing.Point(63, 3);
             this.checkBoxEditProducts.Name = "checkBoxEditProducts";
-            this.checkBoxEditProducts.Size = new System.Drawing.Size(77, 20);
+            this.checkBoxEditProducts.Size = new System.Drawing.Size(78, 20);
             this.checkBoxEditProducts.TabIndex = 1;
             this.checkBoxEditProducts.Text = "Modificar";
             this.checkBoxEditProducts.UseVisualStyleBackColor = true;
@@ -1065,9 +1065,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxDeleteProducts.AutoSize = true;
             this.checkBoxDeleteProducts.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxDeleteProducts.Location = new System.Drawing.Point(145, 3);
+            this.checkBoxDeleteProducts.Location = new System.Drawing.Point(147, 3);
             this.checkBoxDeleteProducts.Name = "checkBoxDeleteProducts";
-            this.checkBoxDeleteProducts.Size = new System.Drawing.Size(68, 20);
+            this.checkBoxDeleteProducts.Size = new System.Drawing.Size(69, 20);
             this.checkBoxDeleteProducts.TabIndex = 2;
             this.checkBoxDeleteProducts.Text = "Eliminar";
             this.checkBoxDeleteProducts.UseVisualStyleBackColor = true;
@@ -1078,7 +1078,7 @@ namespace PresentationLayer.Forms.Users
             this.checkBoxProducts.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkBoxProducts.Location = new System.Drawing.Point(4, 217);
             this.checkBoxProducts.Name = "checkBoxProducts";
-            this.checkBoxProducts.Size = new System.Drawing.Size(80, 20);
+            this.checkBoxProducts.Size = new System.Drawing.Size(81, 20);
             this.checkBoxProducts.TabIndex = 7;
             this.checkBoxProducts.Text = "Productos";
             this.checkBoxProducts.UseVisualStyleBackColor = true;
@@ -1101,7 +1101,7 @@ namespace PresentationLayer.Forms.Users
             this.checkBoxCreateDollarExchangeRate.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkBoxCreateDollarExchangeRate.Location = new System.Drawing.Point(3, 3);
             this.checkBoxCreateDollarExchangeRate.Name = "checkBoxCreateDollarExchangeRate";
-            this.checkBoxCreateDollarExchangeRate.Size = new System.Drawing.Size(53, 20);
+            this.checkBoxCreateDollarExchangeRate.Size = new System.Drawing.Size(54, 20);
             this.checkBoxCreateDollarExchangeRate.TabIndex = 0;
             this.checkBoxCreateDollarExchangeRate.Text = "Crear";
             this.checkBoxCreateDollarExchangeRate.UseVisualStyleBackColor = true;
@@ -1110,9 +1110,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxEditDollarExchangeRate.AutoSize = true;
             this.checkBoxEditDollarExchangeRate.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxEditDollarExchangeRate.Location = new System.Drawing.Point(62, 3);
+            this.checkBoxEditDollarExchangeRate.Location = new System.Drawing.Point(63, 3);
             this.checkBoxEditDollarExchangeRate.Name = "checkBoxEditDollarExchangeRate";
-            this.checkBoxEditDollarExchangeRate.Size = new System.Drawing.Size(77, 20);
+            this.checkBoxEditDollarExchangeRate.Size = new System.Drawing.Size(78, 20);
             this.checkBoxEditDollarExchangeRate.TabIndex = 1;
             this.checkBoxEditDollarExchangeRate.Text = "Modificar";
             this.checkBoxEditDollarExchangeRate.UseVisualStyleBackColor = true;
@@ -1121,9 +1121,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxDeleteDollarExchangeRate.AutoSize = true;
             this.checkBoxDeleteDollarExchangeRate.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxDeleteDollarExchangeRate.Location = new System.Drawing.Point(145, 3);
+            this.checkBoxDeleteDollarExchangeRate.Location = new System.Drawing.Point(147, 3);
             this.checkBoxDeleteDollarExchangeRate.Name = "checkBoxDeleteDollarExchangeRate";
-            this.checkBoxDeleteDollarExchangeRate.Size = new System.Drawing.Size(68, 20);
+            this.checkBoxDeleteDollarExchangeRate.Size = new System.Drawing.Size(69, 20);
             this.checkBoxDeleteDollarExchangeRate.TabIndex = 2;
             this.checkBoxDeleteDollarExchangeRate.Text = "Eliminar";
             this.checkBoxDeleteDollarExchangeRate.UseVisualStyleBackColor = true;
@@ -1134,7 +1134,7 @@ namespace PresentationLayer.Forms.Users
             this.checkBoxDollarExchangeRate.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkBoxDollarExchangeRate.Location = new System.Drawing.Point(4, 185);
             this.checkBoxDollarExchangeRate.Name = "checkBoxDollarExchangeRate";
-            this.checkBoxDollarExchangeRate.Size = new System.Drawing.Size(112, 20);
+            this.checkBoxDollarExchangeRate.Size = new System.Drawing.Size(113, 20);
             this.checkBoxDollarExchangeRate.TabIndex = 6;
             this.checkBoxDollarExchangeRate.Text = "Cambio de dolar";
             this.checkBoxDollarExchangeRate.UseVisualStyleBackColor = true;
@@ -1157,7 +1157,7 @@ namespace PresentationLayer.Forms.Users
             this.checkBoxCreateMethodPayment.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkBoxCreateMethodPayment.Location = new System.Drawing.Point(3, 3);
             this.checkBoxCreateMethodPayment.Name = "checkBoxCreateMethodPayment";
-            this.checkBoxCreateMethodPayment.Size = new System.Drawing.Size(53, 20);
+            this.checkBoxCreateMethodPayment.Size = new System.Drawing.Size(54, 20);
             this.checkBoxCreateMethodPayment.TabIndex = 0;
             this.checkBoxCreateMethodPayment.Text = "Crear";
             this.checkBoxCreateMethodPayment.UseVisualStyleBackColor = true;
@@ -1166,9 +1166,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxEditMethodPayment.AutoSize = true;
             this.checkBoxEditMethodPayment.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxEditMethodPayment.Location = new System.Drawing.Point(62, 3);
+            this.checkBoxEditMethodPayment.Location = new System.Drawing.Point(63, 3);
             this.checkBoxEditMethodPayment.Name = "checkBoxEditMethodPayment";
-            this.checkBoxEditMethodPayment.Size = new System.Drawing.Size(77, 20);
+            this.checkBoxEditMethodPayment.Size = new System.Drawing.Size(78, 20);
             this.checkBoxEditMethodPayment.TabIndex = 1;
             this.checkBoxEditMethodPayment.Text = "Modificar";
             this.checkBoxEditMethodPayment.UseVisualStyleBackColor = true;
@@ -1177,9 +1177,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxDeleteMethodPayment.AutoSize = true;
             this.checkBoxDeleteMethodPayment.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxDeleteMethodPayment.Location = new System.Drawing.Point(145, 3);
+            this.checkBoxDeleteMethodPayment.Location = new System.Drawing.Point(147, 3);
             this.checkBoxDeleteMethodPayment.Name = "checkBoxDeleteMethodPayment";
-            this.checkBoxDeleteMethodPayment.Size = new System.Drawing.Size(68, 20);
+            this.checkBoxDeleteMethodPayment.Size = new System.Drawing.Size(69, 20);
             this.checkBoxDeleteMethodPayment.TabIndex = 2;
             this.checkBoxDeleteMethodPayment.Text = "Eliminar";
             this.checkBoxDeleteMethodPayment.UseVisualStyleBackColor = true;
@@ -1190,7 +1190,7 @@ namespace PresentationLayer.Forms.Users
             this.checkBoxMethodPayments.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkBoxMethodPayments.Location = new System.Drawing.Point(4, 155);
             this.checkBoxMethodPayments.Name = "checkBoxMethodPayments";
-            this.checkBoxMethodPayments.Size = new System.Drawing.Size(122, 20);
+            this.checkBoxMethodPayments.Size = new System.Drawing.Size(123, 20);
             this.checkBoxMethodPayments.TabIndex = 5;
             this.checkBoxMethodPayments.Text = "Metodos de  pago";
             this.checkBoxMethodPayments.UseVisualStyleBackColor = true;
@@ -1213,7 +1213,7 @@ namespace PresentationLayer.Forms.Users
             this.checkBoxCreateUnitOfMeasurement.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkBoxCreateUnitOfMeasurement.Location = new System.Drawing.Point(3, 3);
             this.checkBoxCreateUnitOfMeasurement.Name = "checkBoxCreateUnitOfMeasurement";
-            this.checkBoxCreateUnitOfMeasurement.Size = new System.Drawing.Size(53, 20);
+            this.checkBoxCreateUnitOfMeasurement.Size = new System.Drawing.Size(54, 20);
             this.checkBoxCreateUnitOfMeasurement.TabIndex = 0;
             this.checkBoxCreateUnitOfMeasurement.Text = "Crear";
             this.checkBoxCreateUnitOfMeasurement.UseVisualStyleBackColor = true;
@@ -1222,9 +1222,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxEditUnitOfMeasurement.AutoSize = true;
             this.checkBoxEditUnitOfMeasurement.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxEditUnitOfMeasurement.Location = new System.Drawing.Point(62, 3);
+            this.checkBoxEditUnitOfMeasurement.Location = new System.Drawing.Point(63, 3);
             this.checkBoxEditUnitOfMeasurement.Name = "checkBoxEditUnitOfMeasurement";
-            this.checkBoxEditUnitOfMeasurement.Size = new System.Drawing.Size(77, 20);
+            this.checkBoxEditUnitOfMeasurement.Size = new System.Drawing.Size(78, 20);
             this.checkBoxEditUnitOfMeasurement.TabIndex = 1;
             this.checkBoxEditUnitOfMeasurement.Text = "Modificar";
             this.checkBoxEditUnitOfMeasurement.UseVisualStyleBackColor = true;
@@ -1233,9 +1233,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxDeleteUnitOfMeasurement.AutoSize = true;
             this.checkBoxDeleteUnitOfMeasurement.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxDeleteUnitOfMeasurement.Location = new System.Drawing.Point(145, 3);
+            this.checkBoxDeleteUnitOfMeasurement.Location = new System.Drawing.Point(147, 3);
             this.checkBoxDeleteUnitOfMeasurement.Name = "checkBoxDeleteUnitOfMeasurement";
-            this.checkBoxDeleteUnitOfMeasurement.Size = new System.Drawing.Size(68, 20);
+            this.checkBoxDeleteUnitOfMeasurement.Size = new System.Drawing.Size(69, 20);
             this.checkBoxDeleteUnitOfMeasurement.TabIndex = 2;
             this.checkBoxDeleteUnitOfMeasurement.Text = "Eliminar";
             this.checkBoxDeleteUnitOfMeasurement.UseVisualStyleBackColor = true;
@@ -1246,7 +1246,7 @@ namespace PresentationLayer.Forms.Users
             this.checkBoxUnitOfMeasurements.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkBoxUnitOfMeasurements.Location = new System.Drawing.Point(4, 125);
             this.checkBoxUnitOfMeasurements.Name = "checkBoxUnitOfMeasurements";
-            this.checkBoxUnitOfMeasurements.Size = new System.Drawing.Size(122, 20);
+            this.checkBoxUnitOfMeasurements.Size = new System.Drawing.Size(123, 20);
             this.checkBoxUnitOfMeasurements.TabIndex = 4;
             this.checkBoxUnitOfMeasurements.Text = "Unidad de medida";
             this.checkBoxUnitOfMeasurements.UseVisualStyleBackColor = true;
@@ -1269,7 +1269,7 @@ namespace PresentationLayer.Forms.Users
             this.checkBoxCreateStore.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkBoxCreateStore.Location = new System.Drawing.Point(3, 3);
             this.checkBoxCreateStore.Name = "checkBoxCreateStore";
-            this.checkBoxCreateStore.Size = new System.Drawing.Size(53, 20);
+            this.checkBoxCreateStore.Size = new System.Drawing.Size(54, 20);
             this.checkBoxCreateStore.TabIndex = 0;
             this.checkBoxCreateStore.Text = "Crear";
             this.checkBoxCreateStore.UseVisualStyleBackColor = true;
@@ -1278,9 +1278,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxEditStore.AutoSize = true;
             this.checkBoxEditStore.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxEditStore.Location = new System.Drawing.Point(62, 3);
+            this.checkBoxEditStore.Location = new System.Drawing.Point(63, 3);
             this.checkBoxEditStore.Name = "checkBoxEditStore";
-            this.checkBoxEditStore.Size = new System.Drawing.Size(77, 20);
+            this.checkBoxEditStore.Size = new System.Drawing.Size(78, 20);
             this.checkBoxEditStore.TabIndex = 1;
             this.checkBoxEditStore.Text = "Modificar";
             this.checkBoxEditStore.UseVisualStyleBackColor = true;
@@ -1289,9 +1289,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxDeleteStore.AutoSize = true;
             this.checkBoxDeleteStore.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxDeleteStore.Location = new System.Drawing.Point(145, 3);
+            this.checkBoxDeleteStore.Location = new System.Drawing.Point(147, 3);
             this.checkBoxDeleteStore.Name = "checkBoxDeleteStore";
-            this.checkBoxDeleteStore.Size = new System.Drawing.Size(68, 20);
+            this.checkBoxDeleteStore.Size = new System.Drawing.Size(69, 20);
             this.checkBoxDeleteStore.TabIndex = 2;
             this.checkBoxDeleteStore.Text = "Eliminar";
             this.checkBoxDeleteStore.UseVisualStyleBackColor = true;
@@ -1302,7 +1302,7 @@ namespace PresentationLayer.Forms.Users
             this.checkBoxStore.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkBoxStore.Location = new System.Drawing.Point(4, 95);
             this.checkBoxStore.Name = "checkBoxStore";
-            this.checkBoxStore.Size = new System.Drawing.Size(66, 20);
+            this.checkBoxStore.Size = new System.Drawing.Size(67, 20);
             this.checkBoxStore.TabIndex = 3;
             this.checkBoxStore.Text = "Bodega";
             this.checkBoxStore.UseVisualStyleBackColor = true;
@@ -1325,7 +1325,7 @@ namespace PresentationLayer.Forms.Users
             this.checkBoxCreateCategory.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkBoxCreateCategory.Location = new System.Drawing.Point(3, 3);
             this.checkBoxCreateCategory.Name = "checkBoxCreateCategory";
-            this.checkBoxCreateCategory.Size = new System.Drawing.Size(53, 20);
+            this.checkBoxCreateCategory.Size = new System.Drawing.Size(54, 20);
             this.checkBoxCreateCategory.TabIndex = 0;
             this.checkBoxCreateCategory.Text = "Crear";
             this.checkBoxCreateCategory.UseVisualStyleBackColor = true;
@@ -1334,9 +1334,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxEditCategory.AutoSize = true;
             this.checkBoxEditCategory.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxEditCategory.Location = new System.Drawing.Point(62, 3);
+            this.checkBoxEditCategory.Location = new System.Drawing.Point(63, 3);
             this.checkBoxEditCategory.Name = "checkBoxEditCategory";
-            this.checkBoxEditCategory.Size = new System.Drawing.Size(77, 20);
+            this.checkBoxEditCategory.Size = new System.Drawing.Size(78, 20);
             this.checkBoxEditCategory.TabIndex = 1;
             this.checkBoxEditCategory.Text = "Modificar";
             this.checkBoxEditCategory.UseVisualStyleBackColor = true;
@@ -1345,9 +1345,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxDeleteCategory.AutoSize = true;
             this.checkBoxDeleteCategory.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxDeleteCategory.Location = new System.Drawing.Point(145, 3);
+            this.checkBoxDeleteCategory.Location = new System.Drawing.Point(147, 3);
             this.checkBoxDeleteCategory.Name = "checkBoxDeleteCategory";
-            this.checkBoxDeleteCategory.Size = new System.Drawing.Size(68, 20);
+            this.checkBoxDeleteCategory.Size = new System.Drawing.Size(69, 20);
             this.checkBoxDeleteCategory.TabIndex = 2;
             this.checkBoxDeleteCategory.Text = "Eliminar";
             this.checkBoxDeleteCategory.UseVisualStyleBackColor = true;
@@ -1358,7 +1358,7 @@ namespace PresentationLayer.Forms.Users
             this.checkBoxCategories.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkBoxCategories.Location = new System.Drawing.Point(4, 65);
             this.checkBoxCategories.Name = "checkBoxCategories";
-            this.checkBoxCategories.Size = new System.Drawing.Size(81, 20);
+            this.checkBoxCategories.Size = new System.Drawing.Size(82, 20);
             this.checkBoxCategories.TabIndex = 2;
             this.checkBoxCategories.Text = "Categorías";
             this.checkBoxCategories.UseVisualStyleBackColor = true;
@@ -1381,7 +1381,7 @@ namespace PresentationLayer.Forms.Users
             this.checkBoxCreateBrand.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkBoxCreateBrand.Location = new System.Drawing.Point(3, 3);
             this.checkBoxCreateBrand.Name = "checkBoxCreateBrand";
-            this.checkBoxCreateBrand.Size = new System.Drawing.Size(53, 20);
+            this.checkBoxCreateBrand.Size = new System.Drawing.Size(54, 20);
             this.checkBoxCreateBrand.TabIndex = 0;
             this.checkBoxCreateBrand.Text = "Crear";
             this.checkBoxCreateBrand.UseVisualStyleBackColor = true;
@@ -1390,9 +1390,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxEditBrand.AutoSize = true;
             this.checkBoxEditBrand.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxEditBrand.Location = new System.Drawing.Point(62, 3);
+            this.checkBoxEditBrand.Location = new System.Drawing.Point(63, 3);
             this.checkBoxEditBrand.Name = "checkBoxEditBrand";
-            this.checkBoxEditBrand.Size = new System.Drawing.Size(77, 20);
+            this.checkBoxEditBrand.Size = new System.Drawing.Size(78, 20);
             this.checkBoxEditBrand.TabIndex = 1;
             this.checkBoxEditBrand.Text = "Modificar";
             this.checkBoxEditBrand.UseVisualStyleBackColor = true;
@@ -1401,9 +1401,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxDeleteBrand.AutoSize = true;
             this.checkBoxDeleteBrand.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxDeleteBrand.Location = new System.Drawing.Point(145, 3);
+            this.checkBoxDeleteBrand.Location = new System.Drawing.Point(147, 3);
             this.checkBoxDeleteBrand.Name = "checkBoxDeleteBrand";
-            this.checkBoxDeleteBrand.Size = new System.Drawing.Size(68, 20);
+            this.checkBoxDeleteBrand.Size = new System.Drawing.Size(69, 20);
             this.checkBoxDeleteBrand.TabIndex = 2;
             this.checkBoxDeleteBrand.Text = "Eliminar";
             this.checkBoxDeleteBrand.UseVisualStyleBackColor = true;
@@ -1414,7 +1414,7 @@ namespace PresentationLayer.Forms.Users
             this.checkBoxBrands.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkBoxBrands.Location = new System.Drawing.Point(4, 35);
             this.checkBoxBrands.Name = "checkBoxBrands";
-            this.checkBoxBrands.Size = new System.Drawing.Size(64, 20);
+            this.checkBoxBrands.Size = new System.Drawing.Size(65, 20);
             this.checkBoxBrands.TabIndex = 1;
             this.checkBoxBrands.Text = "Marcas";
             this.checkBoxBrands.UseVisualStyleBackColor = true;
@@ -1437,7 +1437,7 @@ namespace PresentationLayer.Forms.Users
             this.checkBoxCreateUser.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkBoxCreateUser.Location = new System.Drawing.Point(3, 3);
             this.checkBoxCreateUser.Name = "checkBoxCreateUser";
-            this.checkBoxCreateUser.Size = new System.Drawing.Size(53, 20);
+            this.checkBoxCreateUser.Size = new System.Drawing.Size(54, 20);
             this.checkBoxCreateUser.TabIndex = 0;
             this.checkBoxCreateUser.Text = "Crear";
             this.checkBoxCreateUser.UseVisualStyleBackColor = true;
@@ -1446,9 +1446,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxEditUser.AutoSize = true;
             this.checkBoxEditUser.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxEditUser.Location = new System.Drawing.Point(62, 3);
+            this.checkBoxEditUser.Location = new System.Drawing.Point(63, 3);
             this.checkBoxEditUser.Name = "checkBoxEditUser";
-            this.checkBoxEditUser.Size = new System.Drawing.Size(77, 20);
+            this.checkBoxEditUser.Size = new System.Drawing.Size(78, 20);
             this.checkBoxEditUser.TabIndex = 1;
             this.checkBoxEditUser.Text = "Modificar";
             this.checkBoxEditUser.UseVisualStyleBackColor = true;
@@ -1457,9 +1457,9 @@ namespace PresentationLayer.Forms.Users
             // 
             this.checkBoxDeleteUser.AutoSize = true;
             this.checkBoxDeleteUser.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxDeleteUser.Location = new System.Drawing.Point(145, 3);
+            this.checkBoxDeleteUser.Location = new System.Drawing.Point(147, 3);
             this.checkBoxDeleteUser.Name = "checkBoxDeleteUser";
-            this.checkBoxDeleteUser.Size = new System.Drawing.Size(68, 20);
+            this.checkBoxDeleteUser.Size = new System.Drawing.Size(69, 20);
             this.checkBoxDeleteUser.TabIndex = 2;
             this.checkBoxDeleteUser.Text = "Eliminar";
             this.checkBoxDeleteUser.UseVisualStyleBackColor = true;
@@ -1470,7 +1470,7 @@ namespace PresentationLayer.Forms.Users
             this.checkBoxUsers.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkBoxUsers.Location = new System.Drawing.Point(4, 6);
             this.checkBoxUsers.Name = "checkBoxUsers";
-            this.checkBoxUsers.Size = new System.Drawing.Size(71, 20);
+            this.checkBoxUsers.Size = new System.Drawing.Size(72, 20);
             this.checkBoxUsers.TabIndex = 0;
             this.checkBoxUsers.Text = "Usuarios";
             this.checkBoxUsers.UseVisualStyleBackColor = true;

@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormNewUnitOfMeasurements));
             this.labelHeader = new System.Windows.Forms.Label();
             this.btnSave = new System.Windows.Forms.Button();
             this.label8 = new System.Windows.Forms.Label();
@@ -55,7 +56,7 @@
             this.btnSave.Location = new System.Drawing.Point(106, 184);
             this.btnSave.Name = "btnSave";
             this.btnSave.Size = new System.Drawing.Size(164, 40);
-            this.btnSave.TabIndex = 48;
+            this.btnSave.TabIndex = 2;
             this.btnSave.Text = "Guardar";
             this.btnSave.TextImageRelation = System.Windows.Forms.TextImageRelation.TextBeforeImage;
             this.btnSave.UseVisualStyleBackColor = true;
@@ -77,7 +78,7 @@
             this.txtName.Location = new System.Drawing.Point(12, 80);
             this.txtName.Name = "txtName";
             this.txtName.Size = new System.Drawing.Size(352, 22);
-            this.txtName.TabIndex = 44;
+            this.txtName.TabIndex = 0;
             this.txtName.Enter += new System.EventHandler(this.txtName_Enter);
             // 
             // label7
@@ -96,7 +97,7 @@
             this.txtAbbreviation.Location = new System.Drawing.Point(12, 140);
             this.txtAbbreviation.Name = "txtAbbreviation";
             this.txtAbbreviation.Size = new System.Drawing.Size(352, 22);
-            this.txtAbbreviation.TabIndex = 50;
+            this.txtAbbreviation.TabIndex = 1;
             this.txtAbbreviation.Enter += new System.EventHandler(this.txtName_Enter);
             // 
             // FormNewUnitOfMeasurements
@@ -110,6 +111,7 @@
             this.Controls.Add(this.label8);
             this.Controls.Add(this.txtName);
             this.Controls.Add(this.label7);
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "FormNewUnitOfMeasurements";
             this.Text = "Unidad de medida";
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.FormNewUnitOfMeasurements_FormClosing);

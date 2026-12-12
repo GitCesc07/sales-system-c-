@@ -13,6 +13,15 @@ namespace PresentationLayer.Forms
     public partial class FormUsers : System.Windows.Forms.Form
     {
         public static EPermissions CurrentUser;
+        EUsers user = new EUsers()
+        {
+            Id = 0,
+            Name = "",
+            NationalID = "",
+            Email = "",
+            TypeUser = "",
+            State = false
+        };
         public FormUsers(EPermissions Users)
         {
             CurrentUser = Users;
@@ -103,7 +112,6 @@ namespace PresentationLayer.Forms
             }
 
         }
-
         private void FnGenerateButtonGridView(string Name, string Header, string Text, int R, int G, int B, int Rtext, int GText, int BText)
         {
             var button = new DataGridViewButtonColumn
@@ -119,21 +127,23 @@ namespace PresentationLayer.Forms
             button.DefaultCellStyle.ForeColor = Color.FromArgb(Rtext, GText, BText);
             dataGridViewUsers.Columns.Add(button);
         }
-
-        #endregion
-        private void btnNewUser_Click(object sender, EventArgs e)
+        private void FnOnClickButtonNew(EUsers eUsers)
         {
             EUsers user = new EUsers()
             {
-                Id = 0,
-                Name = "",
-                NationalID = "",
-                Email = "",
-                TypeUser = "",
-                State = false
+                Id = eUsers.Id,
+                Name = eUsers.Name,
+                NationalID = eUsers.NationalID,
+                Email = eUsers.Email,
+                TypeUser = eUsers.TypeUser,
+                State = eUsers.State
             };
-
             FnOpenNewUser(user);
+        }
+        #endregion
+        private void btnNewUser_Click(object sender, EventArgs e)
+        {
+            FnOnClickButtonNew(user);
         }
 
         private void FormUsers_Load(object sender, EventArgs e)
@@ -146,16 +156,7 @@ namespace PresentationLayer.Forms
             if (e.Control && e.KeyCode == Keys.N)
             {
                 e.SuppressKeyPress = true;
-                EUsers user = new EUsers()
-                {
-                    Id = 0,
-                    Name = "",
-                    NationalID = "",
-                    Email = "",
-                    TypeUser = "",
-                    State = false
-                };
-                FnOpenNewUser(user);
+                FnOnClickButtonNew(user);
             }
         }
 
@@ -200,7 +201,7 @@ namespace PresentationLayer.Forms
                 string state = dataGridViewUsers.Rows[e.RowIndex].Cells["State"].Value.ToString();
                 bool valueState = state == "Activo" ? true : false;
 
-                EUsers user = new EUsers()
+                EUsers DataUser = new EUsers()
                 {
                     Id = id,
                     Name = name,
@@ -210,7 +211,7 @@ namespace PresentationLayer.Forms
                     State = valueState
                 };
 
-                FnOpenNewUser(user);
+                FnOnClickButtonNew(DataUser);
             }
         }
 
@@ -226,7 +227,7 @@ namespace PresentationLayer.Forms
                 string state = dataGridViewUsers.Rows[e.RowIndex].Cells["State"].Value.ToString();
                 bool valueState = state == "Activo" ? true : false;
 
-                EUsers user = new EUsers()
+                EUsers DataUser = new EUsers()
                 {
                     Id = id,
                     Name = name,
@@ -236,7 +237,7 @@ namespace PresentationLayer.Forms
                     State = valueState
                 };
 
-                FnOpenNewUser(user);
+                FnOnClickButtonNew(DataUser);
             }
             else
             {

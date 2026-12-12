@@ -42,12 +42,12 @@ namespace PresentationLayer.Forms.Brands
             this.CreationAt = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.panelHeader = new System.Windows.Forms.Panel();
             this.label1 = new System.Windows.Forms.Label();
-            this.btnNewBrand = new System.Windows.Forms.Button();
             this.panelSubHeader = new System.Windows.Forms.Panel();
             this.label2 = new System.Windows.Forms.Label();
             this.textBox1 = new System.Windows.Forms.TextBox();
             this.panelContainer = new System.Windows.Forms.Panel();
             this.panelFooter = new System.Windows.Forms.Panel();
+            this.btnNewBrand = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridViewBrands)).BeginInit();
             this.panelHeader.SuspendLayout();
             this.panelSubHeader.SuspendLayout();
@@ -146,26 +146,6 @@ namespace PresentationLayer.Forms.Brands
             this.label1.Text = "Gestiona las marcas";
             this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
-            // btnNewBrand
-            // 
-            this.btnNewBrand.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.btnNewBrand.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(142)))), ((int)(((byte)(202)))), ((int)(((byte)(230)))));
-            this.btnNewBrand.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnNewBrand.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(142)))), ((int)(((byte)(202)))), ((int)(((byte)(230)))));
-            this.btnNewBrand.FlatAppearance.BorderSize = 0;
-            this.btnNewBrand.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnNewBrand.Font = new System.Drawing.Font("Microsoft PhagsPa", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnNewBrand.ForeColor = System.Drawing.Color.Black;
-            this.btnNewBrand.Image = global::PresentationLayer.Properties.Resources.icon_plus;
-            this.btnNewBrand.Location = new System.Drawing.Point(1120, 1);
-            this.btnNewBrand.Name = "btnNewBrand";
-            this.btnNewBrand.Size = new System.Drawing.Size(143, 33);
-            this.btnNewBrand.TabIndex = 1;
-            this.btnNewBrand.Text = "&Nueva marca";
-            this.btnNewBrand.TextImageRelation = System.Windows.Forms.TextImageRelation.TextBeforeImage;
-            this.btnNewBrand.UseVisualStyleBackColor = false;
-            this.btnNewBrand.Click += new System.EventHandler(this.btnNewBrand_Click);
-            // 
             // panelSubHeader
             // 
             this.panelSubHeader.Controls.Add(this.label2);
@@ -214,6 +194,26 @@ namespace PresentationLayer.Forms.Brands
             this.panelFooter.Name = "panelFooter";
             this.panelFooter.Size = new System.Drawing.Size(1264, 32);
             this.panelFooter.TabIndex = 6;
+            // 
+            // btnNewBrand
+            // 
+            this.btnNewBrand.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnNewBrand.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(142)))), ((int)(((byte)(202)))), ((int)(((byte)(230)))));
+            this.btnNewBrand.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnNewBrand.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(142)))), ((int)(((byte)(202)))), ((int)(((byte)(230)))));
+            this.btnNewBrand.FlatAppearance.BorderSize = 0;
+            this.btnNewBrand.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnNewBrand.Font = new System.Drawing.Font("Microsoft PhagsPa", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnNewBrand.ForeColor = System.Drawing.Color.Black;
+            this.btnNewBrand.Image = global::PresentationLayer.Properties.Resources.icon_plus;
+            this.btnNewBrand.Location = new System.Drawing.Point(1120, 1);
+            this.btnNewBrand.Name = "btnNewBrand";
+            this.btnNewBrand.Size = new System.Drawing.Size(143, 33);
+            this.btnNewBrand.TabIndex = 1;
+            this.btnNewBrand.Text = "&Nueva marca";
+            this.btnNewBrand.TextImageRelation = System.Windows.Forms.TextImageRelation.TextBeforeImage;
+            this.btnNewBrand.UseVisualStyleBackColor = false;
+            this.btnNewBrand.Click += new System.EventHandler(this.btnNewBrand_Click);
             // 
             // FormBrands
             // 

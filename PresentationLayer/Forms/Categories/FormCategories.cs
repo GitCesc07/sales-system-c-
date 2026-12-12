@@ -18,6 +18,12 @@ namespace PresentationLayer.Forms.Categories
     public partial class FormCategories : System.Windows.Forms.Form
     {
         public static EPermissions CurrentUser;
+        ECategories category = new ECategories()
+        {
+            Id = 0,
+            Name = "",
+            State = false
+        };
         public FormCategories(EPermissions Users)
         {
             CurrentUser = Users;
@@ -104,7 +110,6 @@ namespace PresentationLayer.Forms.Categories
             }
 
         }
-
         private void FnGenerateButtonGridView(string Name, string Header, string Text, int R, int G, int B, int Rtext, int GText, int BText)
         {
             var button = new DataGridViewButtonColumn
@@ -120,7 +125,16 @@ namespace PresentationLayer.Forms.Categories
             button.DefaultCellStyle.ForeColor = Color.FromArgb(Rtext, GText, BText);
             dataGridViewCategories.Columns.Add(button);
         }
-
+        private void FnOnClickButtonNew(ECategories eCategories)
+        {
+            ECategories category = new ECategories()
+            {
+                Id = eCategories.Id,
+                Name = eCategories.Name,
+                State = eCategories.State
+            };
+            FnOpenNewCategory(category);
+        }
         #endregion
 
         private void FormCategories_Load(object sender, EventArgs e)
@@ -133,26 +147,13 @@ namespace PresentationLayer.Forms.Categories
             if (e.Control && e.KeyCode == Keys.N)
             {
                 e.SuppressKeyPress = true;
-                ECategories category = new ECategories()
-                {
-                    Id = 0,
-                    Name = "",
-                    State = false
-                };
-                FnOpenNewCategory(category);
+                FnOnClickButtonNew(category);
             }
         }
 
         private void btnNewCategory_Click(object sender, EventArgs e)
         {
-            ECategories category = new ECategories()
-            {
-                Id = 0,
-                Name = "",
-                State = false
-            };
-
-            FnOpenNewCategory(category);
+            FnOnClickButtonNew(category);
         }
 
         private void dataGridViewCategories_CellContentClick(object sender, DataGridViewCellEventArgs e)
@@ -198,14 +199,14 @@ namespace PresentationLayer.Forms.Categories
                 string state = dataGridViewCategories.Rows[e.RowIndex].Cells["State"].Value.ToString();
                 bool valueState = state == "Activo" ? true : false;
 
-                ECategories category = new ECategories()
+                ECategories DataCategory = new ECategories()
                 {
                     Id = id,
                     Name = name,
                     State = valueState
                 };
 
-                FnOpenNewCategory(category);
+                FnOpenNewCategory(DataCategory);
             }
             else
             {

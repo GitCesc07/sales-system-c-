@@ -18,6 +18,12 @@ namespace PresentationLayer.Forms.Brands
     public partial class FormBrands : System.Windows.Forms.Form
     {
         public static EPermissions CurrentUser;
+        EBrands brand = new EBrands()
+        {
+            Id = 0,
+            Name = "",
+            State = false
+        };
         public FormBrands(EPermissions Users)
         {
             CurrentUser = Users;
@@ -119,13 +125,13 @@ namespace PresentationLayer.Forms.Brands
             button.DefaultCellStyle.ForeColor = Color.FromArgb(Rtext, GText, BText);
             dataGridViewBrands.Columns.Add(button);
         }
-        private void FnOnClicButtonNew()
+        private void FnOnClicButtonNew(EBrands eBrands)
         {
             EBrands brand = new EBrands()
             {
-                Id = 0,
-                Name = "",
-                State = false
+                Id = eBrands.Id,
+                Name = eBrands.Name,
+                State = eBrands.State
             };
 
             FnOpenNewBrand(brand);
@@ -142,13 +148,13 @@ namespace PresentationLayer.Forms.Brands
             if (e.Control && e.KeyCode == Keys.N)
             {
                 e.SuppressKeyPress = true;
-                FnOnClicButtonNew();
+                FnOnClicButtonNew(brand);
             }
         }
 
         private void btnNewBrand_Click(object sender, EventArgs e)
         {
-            FnOnClicButtonNew();
+            FnOnClicButtonNew(brand);
         }
 
         private void dataGridViewBrands_CellContentClick(object sender, DataGridViewCellEventArgs e)
@@ -194,14 +200,14 @@ namespace PresentationLayer.Forms.Brands
                 string state = dataGridViewBrands.Rows[e.RowIndex].Cells["State"].Value.ToString();
                 bool valueState = state == "Activo" ? true : false;
 
-                EBrands brand = new EBrands()
+                EBrands DataBrand = new EBrands()
                 {
                     Id = id,
                     Name = name,
                     State = valueState
                 };
 
-                FnOpenNewBrand(brand);
+                FnOpenNewBrand(DataBrand);
             }
             else
             {

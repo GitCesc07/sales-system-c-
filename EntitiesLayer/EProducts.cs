@@ -33,7 +33,7 @@ namespace EntitiesLayer
         public ECategories oCategories { get; set; }
         public EUnitOfMeasurement oUnitOfMeasurement { get; set; }
         public EStore oStore { get; set; }
-        public EUsers oUserCreator { get; set; }
-        public EUsers oUserModification { get; set; }
+        public EUsers oUsersCreator { get; set; }
+        public EUsers oUsersModification { get; set; }
     }
 }

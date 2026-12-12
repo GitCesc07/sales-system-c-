@@ -18,6 +18,12 @@ namespace PresentationLayer.Forms.UnitOfMeasurements
     public partial class FormUnitOfMeasurements : System.Windows.Forms.Form
     {
         public static EPermissions CurrentUser;
+        EUnitOfMeasurement unitOfMeasurement = new EUnitOfMeasurement()
+        {
+            Id = 0,
+            Name = "",
+            Abbreviation = ""
+        };
         public FormUnitOfMeasurements(EPermissions Users)
         {
             CurrentUser = Users;
@@ -30,23 +36,23 @@ namespace PresentationLayer.Forms.UnitOfMeasurements
 
             if (ListUnitOfMeasurements.Count > 0)
             {
-                dataGridViewBrands.Rows.Clear();
+                dataGridViewUnitOfMeasurements.Rows.Clear();
                 foreach (EUnitOfMeasurement item in ListUnitOfMeasurements)
                 {
-                    dataGridViewBrands.Rows.Add(new object[] {
+                    dataGridViewUnitOfMeasurements.Rows.Add(new object[] {
                         item.Id,
                     item.Name,
                     item.Abbreviation,
                     item.CreationAt
                 });
                     //dataGridViewUsers.Refresh();
-                    dataGridViewBrands.Columns["Id"].Visible = false;
+                    dataGridViewUnitOfMeasurements.Columns["Id"].Visible = false;
                 }
 
-                if (dataGridViewBrands.Columns.Contains("btnEdit") && dataGridViewBrands.Columns.Contains("btnDelete"))
+                if (dataGridViewUnitOfMeasurements.Columns.Contains("btnEdit") && dataGridViewUnitOfMeasurements.Columns.Contains("btnDelete"))
                 {
-                    dataGridViewBrands.Columns.Remove("btnEdit");
-                    dataGridViewBrands.Columns.Remove("btnDelete");
+                    dataGridViewUnitOfMeasurements.Columns.Remove("btnEdit");
+                    dataGridViewUnitOfMeasurements.Columns.Remove("btnDelete");
                 }
 
                 FnGenerateButtonGridView(
@@ -80,7 +86,7 @@ namespace PresentationLayer.Forms.UnitOfMeasurements
                 }
             }
         }
-        private void DeleteBrand(int idBrand)
+        private void DeleteUnitOfMeasurements(int idBrand)
         {
             string Message = "";
 
@@ -104,7 +110,6 @@ namespace PresentationLayer.Forms.UnitOfMeasurements
             }
 
         }
-
         private void FnGenerateButtonGridView(string Name, string Header, string Text, int R, int G, int B, int Rtext, int GText, int BText)
         {
             var button = new DataGridViewButtonColumn
@@ -118,9 +123,18 @@ namespace PresentationLayer.Forms.UnitOfMeasurements
 
             button.DefaultCellStyle.BackColor = Color.FromArgb(R, G, B);
             button.DefaultCellStyle.ForeColor = Color.FromArgb(Rtext, GText, BText);
-            dataGridViewBrands.Columns.Add(button);
+            dataGridViewUnitOfMeasurements.Columns.Add(button);
         }
-
+        private void FnOnClickButtonNew(EUnitOfMeasurement eUnitOfMeasurement)
+        {
+            EUnitOfMeasurement unitOfMeasurement = new EUnitOfMeasurement()
+            {
+                Id = eUnitOfMeasurement.Id,
+                Name = eUnitOfMeasurement.Name,
+                Abbreviation = eUnitOfMeasurement.Abbreviation
+            };
+            FnOpenNewUnitOfMeeasurement(unitOfMeasurement);
+        }
         #endregion
 
         private void FormUnitOfMeasurements_Load(object sender, EventArgs e)
@@ -133,25 +147,69 @@ namespace PresentationLayer.Forms.UnitOfMeasurements
             if (e.Control && e.KeyCode == Keys.N)
             {
                 e.SuppressKeyPress = true;
-                EUnitOfMeasurement unitOfMeasurement = new EUnitOfMeasurement()
-                {
-                    Id = 0,
-                    Name = "",
-                    Abbreviation = ""
-                };
-                FnOpenNewUnitOfMeeasurement(unitOfMeasurement);
+                FnOnClickButtonNew(unitOfMeasurement);
             }
         }
 
         private void btnNewBrand_Click(object sender, EventArgs e)
         {
-            EUnitOfMeasurement unitOfMeasurement = new EUnitOfMeasurement()
+            FnOnClickButtonNew(unitOfMeasurement);
+        }
+
+        private void dataGridViewBrands_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+            // Evitar encabezados
+            if (e.RowIndex < 0)
+                return;
+
+            if (dataGridViewUnitOfMeasurements.Columns[e.ColumnIndex].Name == "btnDelete")
             {
-                Id = 0,
-                Name = "",
-                Abbreviation = ""
-            };
-            FnOpenNewUnitOfMeeasurement(unitOfMeasurement);
+                int id = Convert.ToInt32(dataGridViewUnitOfMeasurements.Rows[e.RowIndex].Cells["Id"].Value);
+                string nombre = dataGridViewUnitOfMeasurements.Rows[e.RowIndex].Cells["NameBrands"].Value.ToString();
+
+                if (CustomMessageBox.Show($"¿Seguro deseas eliminar la marca: {nombre}?", ClassRepeat.MessageShow, MessageBoxButtons.YesNo, MessageBoxIcon.Question, this) == DialogResult.Yes)
+                {
+                    DeleteUnitOfMeasurements(id);
+                }
+            }
+            if (dataGridViewUnitOfMeasurements.Columns[e.ColumnIndex].Name == "btnEdit")
+            {
+                int id = Convert.ToInt32(dataGridViewUnitOfMeasurements.Rows[e.RowIndex].Cells["Id"].Value);
+                string name = dataGridViewUnitOfMeasurements.Rows[e.RowIndex].Cells["NameUnitOfMeasurement"].Value.ToString();
+                string abbreviature = dataGridViewUnitOfMeasurements.Rows[e.RowIndex].Cells["Abbreviation"].Value.ToString();
+
+                EUnitOfMeasurement DataUnitOfMeasurements = new EUnitOfMeasurement()
+                {
+                    Id = id,
+                    Name = name,
+                    Abbreviation = abbreviature
+                };
+
+                FnOpenNewUnitOfMeeasurement(DataUnitOfMeasurements);
+            }
+        }
+
+        private void dataGridViewUnitOfMeasurements_CellDoubleClick(object sender, DataGridViewCellEventArgs e)
+        {
+            if (dataGridViewUnitOfMeasurements.Rows.Count > 0)
+            {
+                int id = Convert.ToInt32(dataGridViewUnitOfMeasurements.Rows[e.RowIndex].Cells["Id"].Value);
+                string name = dataGridViewUnitOfMeasurements.Rows[e.RowIndex].Cells["NameUnitOfMeasurement"].Value.ToString();
+                string abbreviature = dataGridViewUnitOfMeasurements.Rows[e.RowIndex].Cells["State"].Value.ToString();
+
+                EUnitOfMeasurement DataUnitOfMeasurements = new EUnitOfMeasurement()
+                {
+                    Id = id,
+                    Name = name,
+                    Abbreviation = abbreviature
+                };
+
+                FnOpenNewUnitOfMeeasurement(DataUnitOfMeasurements);
+            }
+            else
+            {
+                CustomMessageBox.Show("Aún no hay registros en la base de datos", ClassRepeat.MessageShow, MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
         }
     }
 }

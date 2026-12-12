@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormNewCategory));
             this.labelHeader = new System.Windows.Forms.Label();
             this.comboBoxState = new System.Windows.Forms.ComboBox();
             this.label8 = new System.Windows.Forms.Label();
@@ -59,7 +60,7 @@
             this.comboBoxState.Location = new System.Drawing.Point(12, 135);
             this.comboBoxState.Name = "comboBoxState";
             this.comboBoxState.Size = new System.Drawing.Size(352, 22);
-            this.comboBoxState.TabIndex = 39;
+            this.comboBoxState.TabIndex = 1;
             // 
             // label8
             // 
@@ -77,7 +78,7 @@
             this.txtName.Location = new System.Drawing.Point(12, 74);
             this.txtName.Name = "txtName";
             this.txtName.Size = new System.Drawing.Size(352, 22);
-            this.txtName.TabIndex = 38;
+            this.txtName.TabIndex = 0;
             this.txtName.Enter += new System.EventHandler(this.txtName_Enter);
             // 
             // label7
@@ -97,7 +98,7 @@
             this.btnSave.Location = new System.Drawing.Point(106, 178);
             this.btnSave.Name = "btnSave";
             this.btnSave.Size = new System.Drawing.Size(164, 40);
-            this.btnSave.TabIndex = 42;
+            this.btnSave.TabIndex = 2;
             this.btnSave.Text = "Guardar";
             this.btnSave.TextImageRelation = System.Windows.Forms.TextImageRelation.TextBeforeImage;
             this.btnSave.UseVisualStyleBackColor = true;
@@ -114,6 +115,7 @@
             this.Controls.Add(this.label8);
             this.Controls.Add(this.txtName);
             this.Controls.Add(this.label7);
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "FormNewCategory";
             this.Text = "Categoría";
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.FormNewCategory_FormClosing);

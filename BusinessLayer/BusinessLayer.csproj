@@ -45,6 +45,7 @@
     <Compile Include="BCategories.cs" />
     <Compile Include="BCustomers.cs" />
     <Compile Include="BPermissions.cs" />
+    <Compile Include="BProducts.cs" />
     <Compile Include="BStore.cs" />
     <Compile Include="BSuppliers.cs" />
     <Compile Include="BUnitOfmeasurements.cs" />

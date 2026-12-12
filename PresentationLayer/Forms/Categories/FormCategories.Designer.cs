@@ -33,6 +33,7 @@
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormCategories));
             this.dataGridViewCategories = new System.Windows.Forms.DataGridView();
             this.Id = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.NameCategories = new System.Windows.Forms.DataGridViewTextBoxColumn();
@@ -141,7 +142,7 @@
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(373, 18);
             this.label1.TabIndex = 1;
-            this.label1.Text = "Gestiona las marcas";
+            this.label1.Text = "Gestiona las categorías";
             this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // btnNewCategory
@@ -222,6 +223,7 @@
             this.Controls.Add(this.panelFooter);
             this.Controls.Add(this.panelSubHeader);
             this.Controls.Add(this.panelHeader);
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "FormCategories";
             this.Text = "Categorías";
             this.Load += new System.EventHandler(this.FormCategories_Load);

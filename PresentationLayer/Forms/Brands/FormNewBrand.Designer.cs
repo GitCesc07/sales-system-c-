@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormNewBrand));
             this.comboBoxState = new System.Windows.Forms.ComboBox();
             this.label8 = new System.Windows.Forms.Label();
             this.txtName = new System.Windows.Forms.TextBox();
@@ -47,7 +48,7 @@
             this.comboBoxState.Location = new System.Drawing.Point(12, 123);
             this.comboBoxState.Name = "comboBoxState";
             this.comboBoxState.Size = new System.Drawing.Size(352, 22);
-            this.comboBoxState.TabIndex = 33;
+            this.comboBoxState.TabIndex = 1;
             // 
             // label8
             // 
@@ -65,7 +66,7 @@
             this.txtName.Location = new System.Drawing.Point(12, 62);
             this.txtName.Name = "txtName";
             this.txtName.Size = new System.Drawing.Size(352, 22);
-            this.txtName.TabIndex = 32;
+            this.txtName.TabIndex = 0;
             this.txtName.Enter += new System.EventHandler(this.txtName_Enter);
             // 
             // label7
@@ -85,7 +86,7 @@
             this.btnSave.Location = new System.Drawing.Point(106, 166);
             this.btnSave.Name = "btnSave";
             this.btnSave.Size = new System.Drawing.Size(164, 40);
-            this.btnSave.TabIndex = 36;
+            this.btnSave.TabIndex = 2;
             this.btnSave.Text = "Guardar";
             this.btnSave.TextImageRelation = System.Windows.Forms.TextImageRelation.TextBeforeImage;
             this.btnSave.UseVisualStyleBackColor = true;
@@ -114,6 +115,7 @@
             this.Controls.Add(this.label8);
             this.Controls.Add(this.txtName);
             this.Controls.Add(this.label7);
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "FormNewBrand";
             this.Text = "Brand";
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.FormNewBrand_FormClosing);

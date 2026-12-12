@@ -444,6 +444,7 @@ namespace PresentationLayer.Form
             this.btnStore.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.btnStore.UseVisualStyleBackColor = false;
             this.btnStore.Visible = false;
+            this.btnStore.Click += new System.EventHandler(this.btnStore_Click);
             // 
             // btnProducts
             // 
@@ -460,6 +461,7 @@ namespace PresentationLayer.Form
             this.btnProducts.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.btnProducts.UseVisualStyleBackColor = false;
             this.btnProducts.Visible = false;
+            this.btnProducts.Click += new System.EventHandler(this.btnProducts_Click);
             // 
             // btnInventory
             // 

@@ -28,69 +28,100 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle16 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle20 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle17 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle18 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle19 = new System.Windows.Forms.DataGridViewCellStyle();
-            this.dataGridViewBrands = new System.Windows.Forms.DataGridView();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle5 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormUnitOfMeasurements));
+            this.dataGridViewUnitOfMeasurements = new System.Windows.Forms.DataGridView();
+            this.Id = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.NameUnitOfMeasurements = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.Abbreviation = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.CreationAt = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.panelHeader = new System.Windows.Forms.Panel();
             this.label1 = new System.Windows.Forms.Label();
+            this.btnNewBrand = new System.Windows.Forms.Button();
             this.panelSubHeader = new System.Windows.Forms.Panel();
             this.label2 = new System.Windows.Forms.Label();
             this.textBox1 = new System.Windows.Forms.TextBox();
             this.panelContainer = new System.Windows.Forms.Panel();
             this.panelFooter = new System.Windows.Forms.Panel();
-            this.Id = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.NameUnitOfMeasurements = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.Abbreviation = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.CreationAt = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.btnNewBrand = new System.Windows.Forms.Button();
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridViewBrands)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridViewUnitOfMeasurements)).BeginInit();
             this.panelHeader.SuspendLayout();
             this.panelSubHeader.SuspendLayout();
             this.panelContainer.SuspendLayout();
             this.SuspendLayout();
             // 
-            // dataGridViewBrands
+            // dataGridViewUnitOfMeasurements
             // 
-            this.dataGridViewBrands.AllowUserToAddRows = false;
-            this.dataGridViewBrands.AllowUserToDeleteRows = false;
-            this.dataGridViewBrands.AllowUserToOrderColumns = true;
-            this.dataGridViewBrands.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
-            this.dataGridViewBrands.BackgroundColor = System.Drawing.Color.Azure;
-            this.dataGridViewBrands.CellBorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.None;
-            this.dataGridViewBrands.ColumnHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.None;
-            dataGridViewCellStyle16.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle16.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(142)))), ((int)(((byte)(202)))), ((int)(((byte)(230)))));
-            dataGridViewCellStyle16.Font = new System.Drawing.Font("Microsoft PhagsPa", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle16.ForeColor = System.Drawing.SystemColors.WindowText;
-            dataGridViewCellStyle16.Padding = new System.Windows.Forms.Padding(4);
-            dataGridViewCellStyle16.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle16.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle16.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dataGridViewBrands.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle16;
-            this.dataGridViewBrands.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dataGridViewBrands.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
+            this.dataGridViewUnitOfMeasurements.AllowUserToAddRows = false;
+            this.dataGridViewUnitOfMeasurements.AllowUserToDeleteRows = false;
+            this.dataGridViewUnitOfMeasurements.AllowUserToOrderColumns = true;
+            this.dataGridViewUnitOfMeasurements.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.dataGridViewUnitOfMeasurements.BackgroundColor = System.Drawing.Color.Azure;
+            this.dataGridViewUnitOfMeasurements.CellBorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.None;
+            this.dataGridViewUnitOfMeasurements.ColumnHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.None;
+            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(142)))), ((int)(((byte)(202)))), ((int)(((byte)(230)))));
+            dataGridViewCellStyle1.Font = new System.Drawing.Font("Microsoft PhagsPa", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle1.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle1.Padding = new System.Windows.Forms.Padding(4);
+            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dataGridViewUnitOfMeasurements.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
+            this.dataGridViewUnitOfMeasurements.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dataGridViewUnitOfMeasurements.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.Id,
             this.NameUnitOfMeasurements,
             this.Abbreviation,
             this.CreationAt});
-            dataGridViewCellStyle20.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle20.BackColor = System.Drawing.SystemColors.Window;
-            dataGridViewCellStyle20.Font = new System.Drawing.Font("Microsoft PhagsPa", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle20.ForeColor = System.Drawing.SystemColors.ControlText;
-            dataGridViewCellStyle20.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle20.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle20.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.dataGridViewBrands.DefaultCellStyle = dataGridViewCellStyle20;
-            this.dataGridViewBrands.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.dataGridViewBrands.EnableHeadersVisualStyles = false;
-            this.dataGridViewBrands.GridColor = System.Drawing.Color.WhiteSmoke;
-            this.dataGridViewBrands.Location = new System.Drawing.Point(0, 0);
-            this.dataGridViewBrands.Name = "dataGridViewBrands";
-            this.dataGridViewBrands.Size = new System.Drawing.Size(1264, 583);
-            this.dataGridViewBrands.TabIndex = 0;
+            dataGridViewCellStyle5.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle5.BackColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle5.Font = new System.Drawing.Font("Microsoft PhagsPa", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle5.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle5.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle5.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle5.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dataGridViewUnitOfMeasurements.DefaultCellStyle = dataGridViewCellStyle5;
+            this.dataGridViewUnitOfMeasurements.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dataGridViewUnitOfMeasurements.EnableHeadersVisualStyles = false;
+            this.dataGridViewUnitOfMeasurements.GridColor = System.Drawing.Color.WhiteSmoke;
+            this.dataGridViewUnitOfMeasurements.Location = new System.Drawing.Point(0, 0);
+            this.dataGridViewUnitOfMeasurements.Name = "dataGridViewUnitOfMeasurements";
+            this.dataGridViewUnitOfMeasurements.Size = new System.Drawing.Size(1264, 583);
+            this.dataGridViewUnitOfMeasurements.TabIndex = 0;
+            this.dataGridViewUnitOfMeasurements.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridViewBrands_CellContentClick);
+            this.dataGridViewUnitOfMeasurements.CellDoubleClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridViewUnitOfMeasurements_CellDoubleClick);
+            // 
+            // Id
+            // 
+            this.Id.HeaderText = "Id";
+            this.Id.Name = "Id";
+            // 
+            // NameUnitOfMeasurements
+            // 
+            dataGridViewCellStyle2.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.NameUnitOfMeasurements.DefaultCellStyle = dataGridViewCellStyle2;
+            this.NameUnitOfMeasurements.HeaderText = "Unidad de medida";
+            this.NameUnitOfMeasurements.Name = "NameUnitOfMeasurements";
+            // 
+            // Abbreviation
+            // 
+            dataGridViewCellStyle3.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F);
+            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.Abbreviation.DefaultCellStyle = dataGridViewCellStyle3;
+            this.Abbreviation.HeaderText = "Abreviatura";
+            this.Abbreviation.Name = "Abbreviation";
+            // 
+            // CreationAt
+            // 
+            dataGridViewCellStyle4.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F);
+            this.CreationAt.DefaultCellStyle = dataGridViewCellStyle4;
+            this.CreationAt.HeaderText = "F. Creación";
+            this.CreationAt.Name = "CreationAt";
             // 
             // panelHeader
             // 
@@ -111,8 +142,28 @@
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(373, 18);
             this.label1.TabIndex = 1;
-            this.label1.Text = "Gestiona las marcas";
+            this.label1.Text = "Gestiona las unidad de medidas";
             this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            // 
+            // btnNewBrand
+            // 
+            this.btnNewBrand.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnNewBrand.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(142)))), ((int)(((byte)(202)))), ((int)(((byte)(230)))));
+            this.btnNewBrand.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnNewBrand.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(142)))), ((int)(((byte)(202)))), ((int)(((byte)(230)))));
+            this.btnNewBrand.FlatAppearance.BorderSize = 0;
+            this.btnNewBrand.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnNewBrand.Font = new System.Drawing.Font("Microsoft PhagsPa", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnNewBrand.ForeColor = System.Drawing.Color.Black;
+            this.btnNewBrand.Image = global::PresentationLayer.Properties.Resources.icon_plus;
+            this.btnNewBrand.Location = new System.Drawing.Point(1037, 1);
+            this.btnNewBrand.Name = "btnNewBrand";
+            this.btnNewBrand.Size = new System.Drawing.Size(226, 33);
+            this.btnNewBrand.TabIndex = 1;
+            this.btnNewBrand.Text = "&Nueva unidad de medida";
+            this.btnNewBrand.TextImageRelation = System.Windows.Forms.TextImageRelation.TextBeforeImage;
+            this.btnNewBrand.UseVisualStyleBackColor = false;
+            this.btnNewBrand.Click += new System.EventHandler(this.btnNewBrand_Click);
             // 
             // panelSubHeader
             // 
@@ -148,7 +199,7 @@
             // 
             // panelContainer
             // 
-            this.panelContainer.Controls.Add(this.dataGridViewBrands);
+            this.panelContainer.Controls.Add(this.dataGridViewUnitOfMeasurements);
             this.panelContainer.Dock = System.Windows.Forms.DockStyle.Fill;
             this.panelContainer.Location = new System.Drawing.Point(0, 66);
             this.panelContainer.Name = "panelContainer";
@@ -163,54 +214,6 @@
             this.panelFooter.Size = new System.Drawing.Size(1264, 32);
             this.panelFooter.TabIndex = 10;
             // 
-            // Id
-            // 
-            this.Id.HeaderText = "Id";
-            this.Id.Name = "Id";
-            // 
-            // NameUnitOfMeasurements
-            // 
-            dataGridViewCellStyle17.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle17.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.NameUnitOfMeasurements.DefaultCellStyle = dataGridViewCellStyle17;
-            this.NameUnitOfMeasurements.HeaderText = "Unidad de medida";
-            this.NameUnitOfMeasurements.Name = "NameUnitOfMeasurements";
-            // 
-            // Abbreviation
-            // 
-            dataGridViewCellStyle18.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F);
-            dataGridViewCellStyle18.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.Abbreviation.DefaultCellStyle = dataGridViewCellStyle18;
-            this.Abbreviation.HeaderText = "Abreviatura";
-            this.Abbreviation.Name = "Abbreviation";
-            // 
-            // CreationAt
-            // 
-            dataGridViewCellStyle19.Font = new System.Drawing.Font("Microsoft PhagsPa", 9F);
-            this.CreationAt.DefaultCellStyle = dataGridViewCellStyle19;
-            this.CreationAt.HeaderText = "F. Creación";
-            this.CreationAt.Name = "CreationAt";
-            // 
-            // btnNewBrand
-            // 
-            this.btnNewBrand.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.btnNewBrand.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(142)))), ((int)(((byte)(202)))), ((int)(((byte)(230)))));
-            this.btnNewBrand.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnNewBrand.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(142)))), ((int)(((byte)(202)))), ((int)(((byte)(230)))));
-            this.btnNewBrand.FlatAppearance.BorderSize = 0;
-            this.btnNewBrand.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnNewBrand.Font = new System.Drawing.Font("Microsoft PhagsPa", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnNewBrand.ForeColor = System.Drawing.Color.Black;
-            this.btnNewBrand.Image = global::PresentationLayer.Properties.Resources.icon_plus;
-            this.btnNewBrand.Location = new System.Drawing.Point(1037, 1);
-            this.btnNewBrand.Name = "btnNewBrand";
-            this.btnNewBrand.Size = new System.Drawing.Size(226, 33);
-            this.btnNewBrand.TabIndex = 1;
-            this.btnNewBrand.Text = "&Nueva unidad de medida";
-            this.btnNewBrand.TextImageRelation = System.Windows.Forms.TextImageRelation.TextBeforeImage;
-            this.btnNewBrand.UseVisualStyleBackColor = false;
-            this.btnNewBrand.Click += new System.EventHandler(this.btnNewBrand_Click);
-            // 
             // FormUnitOfMeasurements
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -220,10 +223,11 @@
             this.Controls.Add(this.panelFooter);
             this.Controls.Add(this.panelSubHeader);
             this.Controls.Add(this.panelHeader);
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "FormUnitOfMeasurements";
             this.Load += new System.EventHandler(this.FormUnitOfMeasurements_Load);
             this.KeyDown += new System.Windows.Forms.KeyEventHandler(this.FormUnitOfMeasurements_KeyDown);
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridViewBrands)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridViewUnitOfMeasurements)).EndInit();
             this.panelHeader.ResumeLayout(false);
             this.panelSubHeader.ResumeLayout(false);
             this.panelSubHeader.PerformLayout();
@@ -234,7 +238,7 @@
 
         #endregion
 
-        private System.Windows.Forms.DataGridView dataGridViewBrands;
+        private System.Windows.Forms.DataGridView dataGridViewUnitOfMeasurements;
         private System.Windows.Forms.Panel panelHeader;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Button btnNewBrand;

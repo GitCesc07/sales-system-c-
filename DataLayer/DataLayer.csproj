@@ -62,6 +62,7 @@
     <Compile Include="DBrands.cs" />
     <Compile Include="DCategories.cs" />
     <Compile Include="DPermissions.cs" />
+    <Compile Include="DProducts.cs" />
     <Compile Include="DStore.cs" />
     <Compile Include="DSuppliers.cs" />
     <Compile Include="DUnitOfMeasurements.cs" />

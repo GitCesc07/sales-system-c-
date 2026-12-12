@@ -121,6 +121,30 @@
     <Compile Include="Forms\FormMain.Designer.cs">
       <DependentUpon>FormMain.cs</DependentUpon>
     </Compile>
+    <Compile Include="Forms\Products\FormNewProduct.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Products\FormNewProduct.Designer.cs">
+      <DependentUpon>FormNewProduct.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Products\FormProducts.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Products\FormProducts.Designer.cs">
+      <DependentUpon>FormProducts.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Store\FormNewStore.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Store\FormNewStore.Designer.cs">
+      <DependentUpon>FormNewStore.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Store\FormStore.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Store\FormStore.Designer.cs">
+      <DependentUpon>FormStore.cs</DependentUpon>
+    </Compile>
     <Compile Include="Forms\UnitOfMeasurements\FormNewUnitOfMeasurements.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -167,6 +191,18 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\FormMain.resx">
       <DependentUpon>FormMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Products\FormNewProduct.resx">
+      <DependentUpon>FormNewProduct.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Products\FormProducts.resx">
+      <DependentUpon>FormProducts.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Store\FormNewStore.resx">
+      <DependentUpon>FormNewStore.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Store\FormStore.resx">
+      <DependentUpon>FormStore.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\UnitOfMeasurements\FormNewUnitOfMeasurements.resx">
       <DependentUpon>FormNewUnitOfMeasurements.cs</DependentUpon>
@@ -365,6 +401,8 @@
   <ItemGroup>
     <None Include="Resources\currency-change.png" />
   </ItemGroup>
-  <ItemGroup />
+  <ItemGroup>
+    <None Include="Resources\image-empty.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
