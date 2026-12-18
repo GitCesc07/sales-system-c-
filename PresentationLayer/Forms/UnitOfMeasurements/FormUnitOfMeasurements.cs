@@ -2,6 +2,7 @@
 using EntitiesLayer;
 using PresentationLayer.Class;
 using PresentationLayer.Components;
+using PresentationLayer.Controls.Class;
 using PresentationLayer.Forms.Brands;
 using System;
 using System.Collections.Generic;
@@ -28,6 +29,9 @@ namespace PresentationLayer.Forms.UnitOfMeasurements
         {
             CurrentUser = Users;
             InitializeComponent();
+
+            Rounded.PropertiesButton(btnNewUnitOfMeasurements, 0, false, 144, 202, 249, Color.Black);
+            Rounded.SetRounded(btnNewUnitOfMeasurements, 10);
         }
         #region Load data databse
         private void FnLoadUnitOfMeasurements()

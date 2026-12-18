@@ -12,7 +12,7 @@ namespace BusinessLayer
     {
         private DStore objtStore = new DStore();
 
-        public List<EStore> ListCategories()
+        public List<EStore> ListStore()
         {
             return objtStore.ListStore();
         }

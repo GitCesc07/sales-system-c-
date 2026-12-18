@@ -82,14 +82,30 @@
     <Reference Include="System.Net.Http" />
     <Reference Include="System.Windows.Forms" />
     <Reference Include="System.Xml" />
+    <Reference Include="Telerik.Reporting, Version=13.0.19.116, Culture=neutral, PublicKeyToken=a9d7983dfcc261be" />
+    <Reference Include="Telerik.ReportViewer.WinForms, Version=13.0.19.116, Culture=neutral, PublicKeyToken=a9d7983dfcc261be, processorArchitecture=MSIL" />
+    <Reference Include="zxing, Version=0.16.11.0, Culture=neutral, PublicKeyToken=4e88037ac681fe60, processorArchitecture=MSIL">
+      <HintPath>..\packages\ZXing.Net.0.16.11\lib\net48\zxing.dll</HintPath>
+    </Reference>
+    <Reference Include="zxing.presentation, Version=0.16.11.0, Culture=neutral, PublicKeyToken=4e88037ac681fe60, processorArchitecture=MSIL">
+      <HintPath>..\packages\ZXing.Net.0.16.11\lib\net48\zxing.presentation.dll</HintPath>
+    </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Class\BarCodeLabel.cs" />
     <Compile Include="Class\ClassRepeat.cs" />
     <Compile Include="Class\EButtonMenu.cs" />
+    <Compile Include="Class\ClassProducts.cs" />
+    <Compile Include="Class\ImageManager.cs" />
     <Compile Include="Class\ValidateEmail.cs" />
+    <Compile Include="Class\ValidationsTextBox.cs" />
     <Compile Include="Components\CustomeOpenFormChild.cs" />
     <Compile Include="Components\CustomMessageBox.cs">
       <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Class\PanelRounded.cs" />
+    <Compile Include="ControlsUsers\SearchableComboBox.cs">
+      <SubType>UserControl</SubType>
     </Compile>
     <Compile Include="Forms\Brands\FormBrands.cs">
       <SubType>Form</SubType>
@@ -177,6 +193,18 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Reports\FormPreviewReports.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\FormPreviewReports.Designer.cs">
+      <DependentUpon>FormPreviewReports.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\ReportBarCode.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\ReportBarCode.Designer.cs">
+      <DependentUpon>ReportBarCode.cs</DependentUpon>
+    </Compile>
     <EmbeddedResource Include="Forms\Brands\FormBrands.resx">
       <DependentUpon>FormBrands.cs</DependentUpon>
     </EmbeddedResource>
@@ -219,10 +247,17 @@
     <EmbeddedResource Include="Forms\Login.resx">
       <DependentUpon>Login.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Properties\licenses.licx" />
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <SubType>Designer</SubType>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\FormPreviewReports.resx">
+      <DependentUpon>FormPreviewReports.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\ReportBarCode.resx">
+      <DependentUpon>ReportBarCode.cs</DependentUpon>
     </EmbeddedResource>
     <None Include="packages.config" />
     <None Include="Properties\Settings.settings">
@@ -404,5 +439,18 @@
   <ItemGroup>
     <None Include="Resources\image-empty.png" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\upload-image.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon-print.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon-barcode.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\barcode-image.png" />
+  </ItemGroup>
+  <ItemGroup />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

@@ -2,6 +2,7 @@
 using EntitiesLayer;
 using PresentationLayer.Class;
 using PresentationLayer.Components;
+using PresentationLayer.Controls.Class;
 using PresentationLayer.Form;
 using System;
 using System.Collections.Generic;
@@ -20,6 +21,9 @@ namespace PresentationLayer
         public Login()
         {
             InitializeComponent();
+
+            Rounded.PropertiesButton(btnLogin, 0, false, 144, 202, 249, Color.Black);
+            Rounded.SetRounded(btnLogin, 10);
         }
 
         #region Functions

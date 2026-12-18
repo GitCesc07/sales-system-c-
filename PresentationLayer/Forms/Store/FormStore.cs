@@ -2,6 +2,7 @@
 using EntitiesLayer;
 using PresentationLayer.Class;
 using PresentationLayer.Components;
+using PresentationLayer.Controls.Class;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -27,11 +28,13 @@ namespace PresentationLayer.Forms.Store
         {
             CurrentUser = Users;
             InitializeComponent();
+            Rounded.PropertiesButton(btnNewStore, 0, false, 144, 202, 249, Color.Black);
+            Rounded.SetRounded(btnNewStore, 10);
         }
         #region Load data databse
         private void FnLoadStore()
         {
-            List<EStore> ListStore = new BStore().ListCategories();
+            List<EStore> ListStore = new BStore().ListStore();
 
             if (ListStore.Count > 0)
             {
@@ -44,7 +47,6 @@ namespace PresentationLayer.Forms.Store
                     item.State == true ? "Activo" : "Inactivo",
                     item.CreationAt
                 });
-                    //dataGridViewUsers.Refresh();
                     dataGridViewStore.Columns["Id"].Visible = false;
                 }
 

@@ -2,6 +2,7 @@
 using EntitiesLayer;
 using PresentationLayer.Class;
 using PresentationLayer.Components;
+using PresentationLayer.Controls.Class;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -23,6 +24,8 @@ namespace PresentationLayer.Forms.Categories
             CurrentUser = Users;
             DataCategory = Category;
             InitializeComponent();
+            Rounded.PropertiesButton(btnSave, 0, false, 144, 202, 249, Color.Black);
+            Rounded.SetRounded(btnSave, 10);
         }
 
         #region Functions

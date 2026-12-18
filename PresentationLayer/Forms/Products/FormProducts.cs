@@ -2,6 +2,7 @@
 using EntitiesLayer;
 using PresentationLayer.Class;
 using PresentationLayer.Components;
+using PresentationLayer.Controls.Class;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -43,6 +44,9 @@ namespace PresentationLayer.Forms.Products
         {
             CurrentUser = Users;
             InitializeComponent();
+
+            Rounded.PropertiesButton(btnNewProduct, 0, false, 144, 202, 249, Color.Black);
+            Rounded.SetRounded(btnNewProduct, 10);
         }
         #region Load data databse
         private void FnLoadProducts()

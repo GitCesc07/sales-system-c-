@@ -41,7 +41,7 @@
             this.CreationAt = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.panelHeader = new System.Windows.Forms.Panel();
             this.label1 = new System.Windows.Forms.Label();
-            this.btnNewBrand = new System.Windows.Forms.Button();
+            this.btnNewUnitOfMeasurements = new System.Windows.Forms.Button();
             this.panelSubHeader = new System.Windows.Forms.Panel();
             this.label2 = new System.Windows.Forms.Label();
             this.textBox1 = new System.Windows.Forms.TextBox();
@@ -126,7 +126,7 @@
             // panelHeader
             // 
             this.panelHeader.Controls.Add(this.label1);
-            this.panelHeader.Controls.Add(this.btnNewBrand);
+            this.panelHeader.Controls.Add(this.btnNewUnitOfMeasurements);
             this.panelHeader.Dock = System.Windows.Forms.DockStyle.Top;
             this.panelHeader.Location = new System.Drawing.Point(0, 0);
             this.panelHeader.Name = "panelHeader";
@@ -145,25 +145,25 @@
             this.label1.Text = "Gestiona las unidad de medidas";
             this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
-            // btnNewBrand
+            // btnNewUnitOfMeasurements
             // 
-            this.btnNewBrand.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.btnNewBrand.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(142)))), ((int)(((byte)(202)))), ((int)(((byte)(230)))));
-            this.btnNewBrand.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnNewBrand.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(142)))), ((int)(((byte)(202)))), ((int)(((byte)(230)))));
-            this.btnNewBrand.FlatAppearance.BorderSize = 0;
-            this.btnNewBrand.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnNewBrand.Font = new System.Drawing.Font("Microsoft PhagsPa", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnNewBrand.ForeColor = System.Drawing.Color.Black;
-            this.btnNewBrand.Image = global::PresentationLayer.Properties.Resources.icon_plus;
-            this.btnNewBrand.Location = new System.Drawing.Point(1037, 1);
-            this.btnNewBrand.Name = "btnNewBrand";
-            this.btnNewBrand.Size = new System.Drawing.Size(226, 33);
-            this.btnNewBrand.TabIndex = 1;
-            this.btnNewBrand.Text = "&Nueva unidad de medida";
-            this.btnNewBrand.TextImageRelation = System.Windows.Forms.TextImageRelation.TextBeforeImage;
-            this.btnNewBrand.UseVisualStyleBackColor = false;
-            this.btnNewBrand.Click += new System.EventHandler(this.btnNewBrand_Click);
+            this.btnNewUnitOfMeasurements.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnNewUnitOfMeasurements.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(142)))), ((int)(((byte)(202)))), ((int)(((byte)(230)))));
+            this.btnNewUnitOfMeasurements.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnNewUnitOfMeasurements.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(142)))), ((int)(((byte)(202)))), ((int)(((byte)(230)))));
+            this.btnNewUnitOfMeasurements.FlatAppearance.BorderSize = 0;
+            this.btnNewUnitOfMeasurements.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnNewUnitOfMeasurements.Font = new System.Drawing.Font("Microsoft PhagsPa", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnNewUnitOfMeasurements.ForeColor = System.Drawing.Color.Black;
+            this.btnNewUnitOfMeasurements.Image = global::PresentationLayer.Properties.Resources.icon_plus;
+            this.btnNewUnitOfMeasurements.Location = new System.Drawing.Point(1037, 1);
+            this.btnNewUnitOfMeasurements.Name = "btnNewUnitOfMeasurements";
+            this.btnNewUnitOfMeasurements.Size = new System.Drawing.Size(226, 33);
+            this.btnNewUnitOfMeasurements.TabIndex = 1;
+            this.btnNewUnitOfMeasurements.Text = "&Nueva unidad de medida";
+            this.btnNewUnitOfMeasurements.TextImageRelation = System.Windows.Forms.TextImageRelation.TextBeforeImage;
+            this.btnNewUnitOfMeasurements.UseVisualStyleBackColor = false;
+            this.btnNewUnitOfMeasurements.Click += new System.EventHandler(this.btnNewBrand_Click);
             // 
             // panelSubHeader
             // 
@@ -241,7 +241,7 @@
         private System.Windows.Forms.DataGridView dataGridViewUnitOfMeasurements;
         private System.Windows.Forms.Panel panelHeader;
         private System.Windows.Forms.Label label1;
-        private System.Windows.Forms.Button btnNewBrand;
+        private System.Windows.Forms.Button btnNewUnitOfMeasurements;
         private System.Windows.Forms.Panel panelSubHeader;
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.TextBox textBox1;
