@@ -37,6 +37,10 @@ namespace PresentationLayer.Forms.Products
             this.label24 = new System.Windows.Forms.Label();
             this.label18 = new System.Windows.Forms.Label();
             this.panel2 = new System.Windows.Forms.Panel();
+            this.cmbStore = new PresentationLayer.ControlsUsers.SearchableComboBox();
+            this.cmbUniOfMeasurement = new PresentationLayer.ControlsUsers.SearchableComboBox();
+            this.cmbCategory = new PresentationLayer.ControlsUsers.SearchableComboBox();
+            this.cmbBrand = new PresentationLayer.ControlsUsers.SearchableComboBox();
             this.label21 = new System.Windows.Forms.Label();
             this.label22 = new System.Windows.Forms.Label();
             this.label20 = new System.Windows.Forms.Label();
@@ -82,10 +86,6 @@ namespace PresentationLayer.Forms.Products
             this.label16 = new System.Windows.Forms.Label();
             this.txtPrice4 = new System.Windows.Forms.TextBox();
             this.panel1 = new System.Windows.Forms.Panel();
-            this.cmbStore = new PresentationLayer.ControlsUsers.SearchableComboBox();
-            this.cmbUniOfMeasurement = new PresentationLayer.ControlsUsers.SearchableComboBox();
-            this.cmbCategory = new PresentationLayer.ControlsUsers.SearchableComboBox();
-            this.cmbBrand = new PresentationLayer.ControlsUsers.SearchableComboBox();
             this.panel2.SuspendLayout();
             this.panelBarCode.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBoxBarCode)).BeginInit();
@@ -100,6 +100,7 @@ namespace PresentationLayer.Forms.Products
             this.dateTimePickerDueDate.Name = "dateTimePickerDueDate";
             this.dateTimePickerDueDate.Size = new System.Drawing.Size(162, 20);
             this.dateTimePickerDueDate.TabIndex = 33;
+            this.dateTimePickerDueDate.Value = new System.DateTime(2026, 12, 23, 19, 57, 57, 0);
             // 
             // checkBoxExpire
             // 
@@ -168,6 +169,66 @@ namespace PresentationLayer.Forms.Products
             this.panel2.Name = "panel2";
             this.panel2.Size = new System.Drawing.Size(452, 185);
             this.panel2.TabIndex = 37;
+            // 
+            // cmbStore
+            // 
+            this.cmbStore.AddNewText = "+ Nueva marca";
+            this.cmbStore.BackColor = System.Drawing.Color.White;
+            this.cmbStore.DisplayMember = "";
+            this.cmbStore.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.cmbStore.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(50)))), ((int)(((byte)(65)))));
+            this.cmbStore.Location = new System.Drawing.Point(237, 129);
+            this.cmbStore.MinimumSize = new System.Drawing.Size(150, 42);
+            this.cmbStore.Name = "cmbStore";
+            this.cmbStore.SearchText = "";
+            this.cmbStore.Size = new System.Drawing.Size(208, 42);
+            this.cmbStore.TabIndex = 43;
+            this.cmbStore.ValueMember = "";
+            // 
+            // cmbUniOfMeasurement
+            // 
+            this.cmbUniOfMeasurement.AddNewText = "+ Nueva marca";
+            this.cmbUniOfMeasurement.BackColor = System.Drawing.Color.White;
+            this.cmbUniOfMeasurement.DisplayMember = "";
+            this.cmbUniOfMeasurement.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.cmbUniOfMeasurement.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(50)))), ((int)(((byte)(65)))));
+            this.cmbUniOfMeasurement.Location = new System.Drawing.Point(11, 129);
+            this.cmbUniOfMeasurement.MinimumSize = new System.Drawing.Size(150, 42);
+            this.cmbUniOfMeasurement.Name = "cmbUniOfMeasurement";
+            this.cmbUniOfMeasurement.SearchText = "";
+            this.cmbUniOfMeasurement.Size = new System.Drawing.Size(208, 42);
+            this.cmbUniOfMeasurement.TabIndex = 42;
+            this.cmbUniOfMeasurement.ValueMember = "";
+            // 
+            // cmbCategory
+            // 
+            this.cmbCategory.AddNewText = "+ Nueva categoría";
+            this.cmbCategory.BackColor = System.Drawing.Color.White;
+            this.cmbCategory.DisplayMember = "";
+            this.cmbCategory.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.cmbCategory.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(50)))), ((int)(((byte)(65)))));
+            this.cmbCategory.Location = new System.Drawing.Point(237, 32);
+            this.cmbCategory.MinimumSize = new System.Drawing.Size(150, 42);
+            this.cmbCategory.Name = "cmbCategory";
+            this.cmbCategory.SearchText = "";
+            this.cmbCategory.Size = new System.Drawing.Size(208, 42);
+            this.cmbCategory.TabIndex = 41;
+            this.cmbCategory.ValueMember = "";
+            // 
+            // cmbBrand
+            // 
+            this.cmbBrand.AddNewText = "+ Nueva marca";
+            this.cmbBrand.BackColor = System.Drawing.Color.White;
+            this.cmbBrand.DisplayMember = "";
+            this.cmbBrand.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.cmbBrand.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(50)))), ((int)(((byte)(65)))));
+            this.cmbBrand.Location = new System.Drawing.Point(11, 32);
+            this.cmbBrand.MinimumSize = new System.Drawing.Size(150, 42);
+            this.cmbBrand.Name = "cmbBrand";
+            this.cmbBrand.SearchText = "";
+            this.cmbBrand.Size = new System.Drawing.Size(208, 42);
+            this.cmbBrand.TabIndex = 40;
+            this.cmbBrand.ValueMember = "";
             // 
             // label21
             // 
@@ -452,6 +513,7 @@ namespace PresentationLayer.Forms.Products
             this.btnSave.Text = "Guardar";
             this.btnSave.TextImageRelation = System.Windows.Forms.TextImageRelation.TextBeforeImage;
             this.btnSave.UseVisualStyleBackColor = true;
+            this.btnSave.Click += new System.EventHandler(this.btnSave_Click);
             // 
             // label9
             // 
@@ -625,66 +687,6 @@ namespace PresentationLayer.Forms.Products
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(283, 216);
             this.panel1.TabIndex = 34;
-            // 
-            // cmbStore
-            // 
-            this.cmbStore.AddNewText = "+ Nueva marca";
-            this.cmbStore.BackColor = System.Drawing.Color.White;
-            this.cmbStore.DisplayMember = "";
-            this.cmbStore.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.cmbStore.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(50)))), ((int)(((byte)(65)))));
-            this.cmbStore.Location = new System.Drawing.Point(237, 129);
-            this.cmbStore.MinimumSize = new System.Drawing.Size(150, 42);
-            this.cmbStore.Name = "cmbStore";
-            this.cmbStore.SearchText = "";
-            this.cmbStore.Size = new System.Drawing.Size(208, 42);
-            this.cmbStore.TabIndex = 43;
-            this.cmbStore.ValueMember = "";
-            // 
-            // cmbUniOfMeasurement
-            // 
-            this.cmbUniOfMeasurement.AddNewText = "+ Nueva marca";
-            this.cmbUniOfMeasurement.BackColor = System.Drawing.Color.White;
-            this.cmbUniOfMeasurement.DisplayMember = "";
-            this.cmbUniOfMeasurement.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.cmbUniOfMeasurement.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(50)))), ((int)(((byte)(65)))));
-            this.cmbUniOfMeasurement.Location = new System.Drawing.Point(11, 129);
-            this.cmbUniOfMeasurement.MinimumSize = new System.Drawing.Size(150, 42);
-            this.cmbUniOfMeasurement.Name = "cmbUniOfMeasurement";
-            this.cmbUniOfMeasurement.SearchText = "";
-            this.cmbUniOfMeasurement.Size = new System.Drawing.Size(208, 42);
-            this.cmbUniOfMeasurement.TabIndex = 42;
-            this.cmbUniOfMeasurement.ValueMember = "";
-            // 
-            // cmbCategory
-            // 
-            this.cmbCategory.AddNewText = "+ Nueva categoría";
-            this.cmbCategory.BackColor = System.Drawing.Color.White;
-            this.cmbCategory.DisplayMember = "";
-            this.cmbCategory.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.cmbCategory.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(50)))), ((int)(((byte)(65)))));
-            this.cmbCategory.Location = new System.Drawing.Point(237, 32);
-            this.cmbCategory.MinimumSize = new System.Drawing.Size(150, 42);
-            this.cmbCategory.Name = "cmbCategory";
-            this.cmbCategory.SearchText = "";
-            this.cmbCategory.Size = new System.Drawing.Size(208, 42);
-            this.cmbCategory.TabIndex = 41;
-            this.cmbCategory.ValueMember = "";
-            // 
-            // cmbBrand
-            // 
-            this.cmbBrand.AddNewText = "+ Nueva marca";
-            this.cmbBrand.BackColor = System.Drawing.Color.White;
-            this.cmbBrand.DisplayMember = "";
-            this.cmbBrand.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.cmbBrand.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(50)))), ((int)(((byte)(65)))));
-            this.cmbBrand.Location = new System.Drawing.Point(11, 32);
-            this.cmbBrand.MinimumSize = new System.Drawing.Size(150, 42);
-            this.cmbBrand.Name = "cmbBrand";
-            this.cmbBrand.SearchText = "";
-            this.cmbBrand.Size = new System.Drawing.Size(208, 42);
-            this.cmbBrand.TabIndex = 40;
-            this.cmbBrand.ValueMember = "";
             // 
             // FormNewProduct
             // 

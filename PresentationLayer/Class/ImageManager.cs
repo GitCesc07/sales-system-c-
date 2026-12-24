@@ -15,7 +15,7 @@ namespace PresentationLayer.Class
             );
 
         public static string SaveImage(string sourcePath, string folder)
-        {
+        {            
             string destinationFolder = Path.Combine(basePath, folder);
             Directory.CreateDirectory(destinationFolder);
             string extension = Path.GetExtension(sourcePath);
@@ -32,7 +32,7 @@ namespace PresentationLayer.Class
         {
             string fullPath = Path.Combine(basePath, relativePath);
 
-            if(File.Exists(fullPath))
+            if (File.Exists(fullPath))
             {
                 File.Delete(fullPath);
             }
@@ -57,8 +57,9 @@ namespace PresentationLayer.Class
 
             return image;
         }
-        public static void FnOpenImage(PictureBox pictureBoxFoto)
+        public static string FnOpenImage(PictureBox pictureBoxFoto)
         {
+            string fileName = "";
             OpenFileDialog dialog = new OpenFileDialog();
             dialog.Multiselect = false;
             dialog.Title = ClassRepeat.MessageShow;
@@ -72,18 +73,24 @@ namespace PresentationLayer.Class
             if (result == DialogResult.OK)
             {
                 pictureBoxFoto.Image = Image.FromFile(dialog.FileName);
-                string Texto = dialog.FileName;
+                fileName = dialog.FileName;
             }
+
+            return fileName;
         }
-        public static void FnDragDropPictureBox(object sender, DragEventArgs e, PictureBox pictureBoxImagen)
+        public static string FnDragDropPictureBox(object sender, DragEventArgs e, PictureBox pictureBoxImagen)
         {
+            string fileName = "";
             var Data = e.Data.GetData(DataFormats.FileDrop);
             if (Data != null)
             {
                 var Filenames = Data as string[];
                 if (Filenames.Length > 0)
                     pictureBoxImagen.Image = Image.FromFile(Filenames[0]);
+                fileName = Filenames[0];
             }
+
+            return fileName;
         }
         public static void FnCopyPictureBox(object sender, DragEventArgs e)
         {

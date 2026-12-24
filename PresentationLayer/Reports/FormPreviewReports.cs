@@ -16,7 +16,7 @@ namespace PresentationLayer.Reports
     public partial class FormPreviewReports : System.Windows.Forms.Form
     {
         private readonly string _code;
-        private readonly int _quantity;
+        private readonly int _quantity;     
         public FormPreviewReports(string code, int quantity)
         {
             InitializeComponent();

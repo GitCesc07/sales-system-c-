@@ -91,6 +91,7 @@ namespace PresentationLayer.ControlsUsers
             btnDropdown.Cursor = Cursors.Hand;
             btnDropdown.Size = new Size(35, 38);
             btnDropdown.TabIndex = 1;
+            btnDropdown.Cursor = Cursors.Hand;
 
             Controls.Add(txtSearch);
             Controls.Add(btnDropdown);
@@ -126,6 +127,7 @@ namespace PresentationLayer.ControlsUsers
             lstResults.IntegralHeight = false;
             lstResults.ItemHeight = 34;
             lstResults.DrawMode = DrawMode.OwnerDrawFixed;
+            lstResults.Cursor = Cursors.Hand;
 
             dropdownPanel.Controls.Add(lstResults);
             dropdownPanel.Controls.Add(btnAddNew);
@@ -455,10 +457,6 @@ namespace PresentationLayer.ControlsUsers
             e.DrawFocusRectangle();
         }
 
-        // ==========================================
-        // BORDES DEL DESPLEGABLE
-        // ==========================================
-
         private void DropdownPanel_Paint(object sender, PaintEventArgs e)
         {
             using (Pen pen = new Pen(borderColor))
@@ -617,10 +615,6 @@ namespace PresentationLayer.ControlsUsers
             get { return txtSearch.Text; }
             set { txtSearch.Text = value; }
         }
-
-        // ==========================================
-        // EVENTOS PUBLICOS
-        // ==========================================
 
         public event EventHandler SelectedValueChanged;
 

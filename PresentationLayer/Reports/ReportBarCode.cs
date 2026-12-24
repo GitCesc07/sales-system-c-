@@ -5,6 +5,7 @@ using System.Windows.Forms;
 using Telerik.Reporting;
 using Telerik.Reporting.Drawing;
 using PresentationLayer.Class;
+using Telerik.Reporting.Barcodes;
 
 namespace PresentationLayer.Reports
 {

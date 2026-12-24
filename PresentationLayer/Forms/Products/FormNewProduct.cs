@@ -3,10 +3,15 @@ using EntitiesLayer;
 using PresentationLayer.Class;
 using PresentationLayer.Components;
 using PresentationLayer.Controls.Class;
+using PresentationLayer.Forms.Brands;
+using PresentationLayer.Forms.Categories;
+using PresentationLayer.Forms.Store;
+using PresentationLayer.Forms.UnitOfMeasurements;
 using PresentationLayer.Reports;
 using System;
 using System.Collections.Generic;
 using System.Drawing;
+using System.Linq;
 using System.Windows.Forms;
 using ZXing;
 using ZXing.Common;
@@ -17,8 +22,33 @@ namespace PresentationLayer.Forms.Products
     {
         public static EPermissions CurrentUser;
         public static EProducts DataProducts;
+        EBrands brand = new EBrands()
+        {
+            Id = 0,
+            Name = "",
+            State = false
+        };
+        ECategories category = new ECategories()
+        {
+            Id = 0,
+            Name = "",
+            State = false
+        };
 
-        string code = "", imagePath = "";
+        EUnitOfMeasurement unitOfMeasurement = new EUnitOfMeasurement()
+        {
+            Id = 0,
+            Name = "",
+            Abbreviation = ""
+        };
+
+        EStore store = new EStore()
+        {
+            Id = 0,
+            Name = "",
+            State = false
+        };
+        string code = "", imagePath = "", fileName = "";
 
         public FormNewProduct(EPermissions Users, EProducts Product)
         {
@@ -31,7 +61,7 @@ namespace PresentationLayer.Forms.Products
             Rounded.PropertiesButton(buttonPrintBarCode, 0, false, 150, 197, 176, Color.Black);
             Rounded.SetRounded(buttonPrintBarCode, 10);
             Rounded.PropertiesButton(buttonGenerateBarCode, 0, false, 150, 197, 176, Color.Black);
-            Rounded.SetRounded(buttonGenerateBarCode, 10);            
+            Rounded.SetRounded(buttonGenerateBarCode, 10);
         }
 
         #region Functions and validations
@@ -43,17 +73,24 @@ namespace PresentationLayer.Forms.Products
         {
             txtStock.Enabled = v;
         }
-        private void FnEnabledAndCalculate(bool v)
+        #region Validation input
+        private bool FnValidateFields()
         {
-            if (v == true)
+            bool value = true;
+            foreach (var item in ClassRepeat.ListInputs.AsEnumerable().Reverse())
             {
+                if (item.Values == "" || item.Values.Length == 0)
+                {
+                    value = false;
+                    CustomMessageBox.Show("El campo: " + item.Name + " es requerido", ClassRepeat.MessageShow, MessageBoxButtons.OK, MessageBoxIcon.Error, this);
+                    item.Fields.Focus();
 
+                }
             }
-            else
-            {
 
-            }
+            return value;
         }
+        #endregion
         #endregion
         #region LoadData
         private void FnLoadBrands()
@@ -119,7 +156,7 @@ namespace PresentationLayer.Forms.Products
 
             var writer = new BarcodeWriter
             {
-                Format = BarcodeFormat.EAN_13,
+                Format = BarcodeFormat.CODE_128,
                 Options = new EncodingOptions
                 {
                     Width = 400,
@@ -157,7 +194,8 @@ namespace PresentationLayer.Forms.Products
                 return;
             }
 
-            string code = txtBarCode.Text.Trim().Substring(0, 12);
+            //string code = txtBarCode.Text.Trim().Substring(0, 12);
+            string code = txtBarCode.Text.Trim();
             int quantity = Convert.ToInt32(txtAmountPrint.Text);
 
             using (var frm = new FormPreviewReports(code, quantity))
@@ -173,9 +211,11 @@ namespace PresentationLayer.Forms.Products
 
         private void FormNewProduct_Load(object sender, EventArgs e)
         {
+            // Number
             ValidationsTextBox.OnlyNumbers(txtAmountPrint);
             ValidationsTextBox.OnlyNumbers(txtMinimumQuantity);
             ValidationsTextBox.OnlyNumbers(txtMaximumQuantity);
+            ValidationsTextBox.OnlyNumbers(txtStock);
 
             // Decimals
             ValidationsTextBox.OnlyDecimal(txtPurcharsePrice);
@@ -188,10 +228,16 @@ namespace PresentationLayer.Forms.Products
             ValidationsTextBox.OnlyDecimal(txtUtility4);
             ValidationsTextBox.OnlyDecimal(txtPrice4);
 
+
+            // Utility
             ClassProducts.FnConfigCalculate(txtUtility1, txtPrice1, txtPurcharsePrice);
             ClassProducts.FnConfigCalculate(txtUtility2, txtPrice2, txtPurcharsePrice);
             ClassProducts.FnConfigCalculate(txtUtility3, txtPrice3, txtPurcharsePrice);
             ClassProducts.FnConfigCalculate(txtUtility4, txtPrice4, txtPurcharsePrice);
+
+            dateTimePickerDueDate.MinDate = DateTime.Today;
+            dateTimePickerDueDate.Value = DateTime.Today;
+
 
             FnExpiresproduct(false);
             FnInventoryproduct(false);
@@ -202,6 +248,64 @@ namespace PresentationLayer.Forms.Products
             FnLoadCategories();
             FnLoadStore();
             FnLoadUnitOfMeasurements();
+
+
+            cmbBrand.AddNewRequested += CmbBrand_AddNewRequested;
+            cmbCategory.AddNewRequested += CmbCategory_AddNewRequested;
+            cmbUniOfMeasurement.AddNewRequested += CmbUniOfMeasurement_AddNewRequested;
+            cmbStore.AddNewRequested += CmbStore_AddNewRequested;
+        }
+
+        private void CmbStore_AddNewRequested(object sender, EventArgs e)
+        {
+            using (var frm = new FormNewStore(CurrentUser, store))
+            {
+                DialogResult resultado = CustomeOpenFormChild.OpenModal(frm, this);
+
+                if (resultado == DialogResult.OK)
+                {
+                    FnLoadStore();
+                }
+            }
+        }
+
+        private void CmbUniOfMeasurement_AddNewRequested(object sender, EventArgs e)
+        {
+            using (var frm = new FormNewUnitOfMeasurements(CurrentUser, unitOfMeasurement))
+            {
+                DialogResult resultado = CustomeOpenFormChild.OpenModal(frm, this);
+
+                if (resultado == DialogResult.OK)
+                {
+                    FnLoadUnitOfMeasurements();
+                }
+            }
+        }
+
+        private void CmbCategory_AddNewRequested(object sender, EventArgs e)
+        {
+            using (var frm = new FormNewCategory(CurrentUser, category))
+            {
+                DialogResult resultado = CustomeOpenFormChild.OpenModal(frm, this);
+
+                if (resultado == DialogResult.OK)
+                {
+                    FnLoadCategories();
+                }
+            }
+        }
+
+        private void CmbBrand_AddNewRequested(object sender, EventArgs e)
+        {
+            using (var frm = new FormNewBrand(CurrentUser, brand))
+            {
+                DialogResult resultado = CustomeOpenFormChild.OpenModal(frm, this);
+
+                if (resultado == DialogResult.OK)
+                {
+                    FnLoadBrands();
+                }
+            }
         }
 
         private void checkBoxExpire_CheckedChanged(object sender, EventArgs e)
@@ -230,12 +334,34 @@ namespace PresentationLayer.Forms.Products
 
         private void pictureBoxProduct_Click(object sender, EventArgs e)
         {
-            ImageManager.FnOpenImage(pictureBoxProduct);
+            fileName = ImageManager.FnOpenImage(pictureBoxProduct);
         }
 
         private void pictureBoxProduct_DragDrop(object sender, DragEventArgs e)
         {
-            ImageManager.FnDragDropPictureBox(sender, e, pictureBoxProduct);
+            fileName = ImageManager.FnDragDropPictureBox(sender, e, pictureBoxProduct);
+        }
+
+        private void btnSave_Click(object sender, EventArgs e)
+        {
+            if(DataProducts.Name == "")
+            {
+                string Message = "";
+
+                ClassRepeat.AddOption(1, txtBarCode, "Código de barra", txtBarCode.Text);
+                ClassRepeat.AddOption(2, txtName, "Nombre", txtName.Text);
+                ClassRepeat.AddOption(3, txtPurcharsePrice, "Precio de compra", txtPurcharsePrice.Text);
+                ClassRepeat.AddOption(4, txtMinimumQuantity, "Cantidad minima", txtMinimumQuantity.Text);
+                ClassRepeat.AddOption(5, txtMaximumQuantity, "Cantidad maxima", txtMaximumQuantity.Text);
+                ClassRepeat.AddOption(6, txtUtility1, "Utilidad 1", txtUtility1.Text);
+                ClassRepeat.AddOption(7, txtPrice1, "Precio 1", txtPrice1.Text);
+                bool fieldsEmpty = FnValidateFields();
+
+                if (fieldsEmpty == false)
+                {
+                    return;
+                }
+            }
         }
 
         private void pictureBoxProduct_DragEnter(object sender, DragEventArgs e)
@@ -245,14 +371,19 @@ namespace PresentationLayer.Forms.Products
 
         private void buttonUploadImage_Click(object sender, EventArgs e)
         {
-            ImageManager manager = new ImageManager();
+            if (fileName != "")
+            {
+                imagePath = ImageManager.SaveImage(
+                    fileName,
+                    "Products"
+                );
 
-            imagePath = manager.SaveImage(
-                dialog.FileName,
-                "Products"
-            );
-
-            pictureBoxProduct.Image = Image.FromFile(dialog.FileName);
+                pictureBoxProduct.Image = Image.FromFile(fileName);
+            }
+            else
+            {
+                CustomMessageBox.Show("Debes seleccionar una image", ClassRepeat.MessageShow, MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
         }
     }
 }
